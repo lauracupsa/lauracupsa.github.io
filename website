@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Laura Cupsa — 2x World Fitness Champion & NLP Master Coach. 1:1 transformation programs for women: body, digestion, mind & relationships. Online worldwide. 30 years experience · 11,000+ women transformed.">
+<meta name="keywords" content="NLP coach women, fitness coach online, transformation coach, timeline therapy, body mind transformation, Laura Cupsa">
+<meta property="og:title" c<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Laura Cupsa — 2x World Fitness Champion & NLP Master Coach. 1:1 transformation programs for women: body, digestion, mind & relationships. Online worldwide. 30 years experience · 11,000+ women transformed.">
+<meta name="keywords" content="NLP coach women, fitness coach online, transformation coach, timeline therapy, body mind transformation, Laura Cupsa">
+<meta property="og:title" content="Laura Cupsa — Stronger Than Before">
+<meta property="og:description" content="2x World Fitness Champion & NLP Master Coach. Transform your body, digestion, mind & relationships. Online 1:1 programs from $200.">
+<meta property="og:url" content="https://lauracupsa.netlify.app">
+<title>Laura Cupsa — Stronger Than Before</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#B8832A;--gold-light:#D4A854;--gold-pale:#F5EDD6;
+  --dark:#FAF6F0;--dark2:#F2EBE0;--dark3:#EAE0D4;--card:#FFFFFF;--card2:#F8F3EC;
+  --cream:#3D2B1A;--cream2:#5A3E28;
+  --text:#2C1A0E;--muted:#7A6050;--muted2:#9A8070;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'DM Sans',-apple-system,sans-serif;
+  --border:#D4C4B0;
+}
+html{scroll-behavior:smooth}
+body{background:var(--dark);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.7;overflow-x:hidden}
+
+/* URGENCY BAR */
+.urgency-bar{background:linear-gradient(90deg,#3D2B1A,#5A3E28,#3D2B1A);border-bottom:0.5px solid rgba(184,131,42,0.4);padding:10px 24px;text-align:center;font-size:12px;color:#F5EDD6;letter-spacing:.08em;position:relative;overflow:hidden}
+.urgency-bar::before{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.06),transparent);animation:sweep 4s ease-in-out infinite}
+@keyframes sweep{0%{left:-100%}100%{left:200%}}
+.urgency-bar strong{color:#FFD98A}
+
+/* NAV */
+nav{position:sticky;top:0;left:0;right:0;z-index:100;padding:16px 40px;display:flex;justify-content:space-between;align-items:center;background:rgba(250,246,240,0.97);backdrop-filter:blur(16px);border-bottom:0.5px solid #D4C4B0}
+.nav-brand{font-family:var(--serif);font-size:22px;font-weight:400;color:#2C1A0E;letter-spacing:.02em}
+.nav-brand span{color:#B8832A}
+.nav-cta{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#FAF6F0;background:#B8832A;padding:10px 24px;border-radius:1px;cursor:pointer;border:none;transition:all .2s;text-decoration:none}
+.nav-cta:hover{background:var(--gold-light);transform:translateY(-1px)}
+@media(max-width:600px){nav{padding:12px 20px}.nav-brand{font-size:17px}.nav-cta{padding:8px 14px;font-size:10px}}
+
+/* HERO — CENTERED */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(80px,12vw,140px) clamp(20px,6vw,80px) clamp(60px,8vw,100px);position:relative;overflow:hidden;background:linear-gradient(160deg,#FDF8F2 0%,#F5EDD6 50%,#EDE0CC 100%)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 100% 80% at 50% -5%,rgba(184,131,42,0.12) 0%,transparent 65%)}
+.hero-particles{position:absolute;inset:0;pointer-events:none}
+.particle{position:absolute;width:1px;height:1px;background:#B8832A;border-radius:50%;opacity:0;animation:float var(--dur) var(--delay) ease-in-out infinite}
+@keyframes float{0%{opacity:0;transform:translateY(0) scale(0)}20%{opacity:.6}80%{opacity:.2}100%{opacity:0;transform:translateY(-120px) scale(1.5)}}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(184,131,42,0.08) 1px,transparent 1px),linear-gradient(90deg,rgba(184,131,42,0.08) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 80% 60% at 50% 50%,black 30%,transparent 100%)}
+.hero-inner{position:relative;z-index:1;max-width:900px;width:100%}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(184,131,42,0.4);padding:8px 18px;border-radius:1px;margin-bottom:40px;background:rgba(184,131,42,0.08)}
+.hero-tag .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.7)}}
+.hero-tag span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#8B5E1A}
+.hero h1{font-family:var(--serif);font-size:clamp(64px,11vw,130px);font-weight:300;line-height:.9;letter-spacing:-.02em;margin-bottom:16px;color:#2C1A0E}
+.hero h1 em{font-style:italic;color:#B8832A;display:block}
+.hero-line{width:60px;height:1px;background:#B8832A;margin:24px auto;opacity:.6}
+.hero-sub{font-family:var(--serif);font-size:clamp(18px,2.5vw,26px);font-weight:300;font-style:italic;color:#7A5A3A;margin-bottom:24px}
+.hero-desc{font-size:clamp(14px,1.8vw,16px);color:#7A5A3A;max-width:580px;margin:0 auto 52px;line-height:1.9}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;margin-bottom:64px}
+.btn-gold{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#FAF6F0;background:#B8832A;padding:16px 40px;border-radius:1px;cursor:pointer;border:none;transition:all .25s;text-decoration:none;display:inline-block;position:relative;overflow:hidden}
+.btn-gold::after{content:'';position:absolute;top:50%;left:50%;width:0;height:0;background:rgba(255,255,255,0.2);border-radius:50%;transform:translate(-50%,-50%);transition:width .4s,height .4s}
+.btn-gold:hover::after{width:200px;height:200px}
+.btn-gold:hover{background:#8B5E1A;transform:translateY(-2px);box-shadow:0 8px 32px rgba(184,131,42,0.3)}
+.btn-outline{font-size:12px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:#7A5A3A;border:1px solid #C4A882;padding:16px 36px;border-radius:1px;cursor:pointer;background:transparent;transition:all .2s;text-decoration:none;display:inline-block}
+.btn-outline:hover{border-color:#8B5E1A;color:#2C1A0E;background:#F5EDD6}
+.hero-stats{display:flex;gap:clamp(28px,5vw,64px);flex-wrap:wrap;justify-content:center}
+.stat-item{text-align:center}
+.stat-item .num{font-family:var(--serif);font-size:clamp(30px,4vw,48px);font-weight:300;color:#B8832A;line-height:1}
+.stat-item .lbl{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#9A7A5A;margin-top:4px}
+.stat-divider{width:0.5px;height:40px;background:var(--border);align-self:center}
+@media(max-width:480px){.stat-divider{display:none}}
+
+/* SCROLL INDICATOR */
+.scroll-hint{margin-top:56px;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.35}
+.scroll-hint span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#9A7A5A}
+.scroll-line{width:0.5px;height:48px;background:linear-gradient(to bottom,var(--gold),transparent);animation:scrollDrop 2s ease-in-out infinite}
+@keyframes scrollDrop{0%{opacity:0;transform:scaleY(0);transform-origin:top}60%{opacity:1}100%{opacity:0;transform:scaleY(1);transform-origin:top}}
+
+/* SECTIONS */
+section{padding:clamp(70px,9vw,120px) clamp(20px,5vw,80px)}
+.container{max-width:800px;margin:0 auto}
+.container-wide{max-width:1100px;margin:0 auto}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#B8832A;margin-bottom:20px;display:block}
+h2.serif{font-family:var(--serif);font-size:clamp(36px,5vw,68px);font-weight:300;line-height:1.05;letter-spacing:-.01em;color:#2C1A0E}
+h2.serif em{font-style:italic;color:#B8832A}
+.divider{width:48px;height:1px;background:#B8832A;margin:32px 0;opacity:.5}
+
+/* WITH VS WITHOUT */
+.wvw-section{background:var(--dark2);border-top:0.5px solid var(--border)}
+.wvw-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:48px;border:1px solid #D4C4B0;border-radius:8px;overflow:hidden}
+.wvw-col{padding:36px 32px}
+.wvw-col.without{background:#FDF0F0;border-right:1px solid #E8C4C4}
+.wvw-col.with{background:#F0FAF0}
+.wvw-title{font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:24px;display:flex;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid #D4C4B0}
+.wvw-title.bad{color:#CC4444}
+.wvw-title.good{color:#44AA77}
+.wvw-item{display:flex;gap:10px;margin-bottom:14px;font-size:14px;line-height:1.65;align-items:flex-start}
+.wvw-item.bad{color:#8B3A3A}
+.wvw-item.good{color:#2A7A4A}
+.wvw-item .mk{flex-shrink:0;font-size:14px;margin-top:2px}
+@media(max-width:560px){.wvw-grid{grid-template-columns:1fr}.wvw-col.without{border-right:none;border-bottom:0.5px solid var(--border)}}
+
+/* PAIN */
+.pain{background:var(--dark);border-top:0.5px solid var(--border)}
+.pain-intro{font-family:var(--serif);font-size:clamp(20px,3vw,32px);font-weight:300;font-style:italic;color:#5A3E28;line-height:1.5;max-width:640px;margin-bottom:48px}
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #D4C4B0;border-radius:8px;overflow:hidden}
+.pain-item{padding:28px 26px;border-right:1px solid #D4C4B0;border-bottom:1px solid #D4C4B0;background:#FFFFFF}
+.pain-item:nth-child(2n){border-right:none}
+.pain-item:nth-last-child(-n+2){border-bottom:none}
+.pain-mark{color:#B8832A;font-size:16px;margin-bottom:10px}
+.pain-item p{font-size:14px;color:#5A4030;line-height:1.75}
+.pain-item strong{color:#2C1A0E;font-weight:500}
+@media(max-width:520px){.pain-grid{grid-template-columns:1fr}.pain-item{border-right:none}.pain-item:nth-last-child(-n+2){border-bottom:0.5px solid var(--border)}.pain-item:last-child{border-bottom:none}}
+
+/* STORY */
+.story{background:var(--dark2);border-top:0.5px solid var(--border);position:relative;overflow:hidden}
+.story-glow{position:absolute;right:-100px;top:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(201,168,76,0.04) 0%,transparent 70%);pointer-events:none}
+.story-quote{font-family:var(--serif);font-size:clamp(20px,3vw,34px);font-weight:300;font-style:italic;color:#3D2B1A;line-height:1.45;border-left:3px solid #B8832A;padding-left:28px;margin:40px 0}
+.story-body p{font-size:15px;color:#5A4030;line-height:1.9;margin-bottom:20px;max-width:660px}
+/* TIMELINE */
+.timeline{margin-top:48px;padding-top:40px;border-top:0.5px solid var(--border);position:relative;padding-left:32px}
+.timeline::before{content:'';position:absolute;left:8px;top:40px;bottom:0;width:1px;background:linear-gradient(to bottom,#B8832A,transparent)}
+.tl-item{position:relative;margin-bottom:36px}
+.tl-item:last-child{margin-bottom:0}
+.tl-dot{position:absolute;left:-32px;top:6px;width:16px;height:16px;border-radius:50%;border:1.5px solid #B8832A;background:#F5EDE0;z-index:1}
+.tl-dot.active{background:#B8832A}
+.tl-year{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#9A7A5A;margin-bottom:6px}
+.tl-title{font-family:var(--serif);font-size:clamp(16px,2.2vw,22px);font-weight:400;color:#8B5E1A;margin-bottom:8px}
+.tl-desc{font-size:14px;color:#AAA090;line-height:1.75;max-width:580px}
+.tl-badge{display:inline-block;font-size:11px;padding:3px 12px;border-radius:20px;margin-top:10px;background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080}
+
+/* METHOD */
+.method{background:var(--dark);border-top:0.5px solid var(--border)}
+.pillars{margin-top:48px;display:flex;flex-direction:column;gap:0;border:1.5px solid #C4A882;border-radius:8px;overflow:hidden}
+.pillar{display:grid;grid-template-columns:72px 1fr;border-bottom:1.5px solid #C4A882;transition:background .2s;background:#FFFFFF}
+.pillar:hover{background:#FDF8F0}
+.pillar:last-child{border-bottom:none}
+.pillar-num{padding:32px 20px;font-family:var(--serif);font-size:56px;font-weight:300;color:#C4A882;line-height:1;display:flex;align-items:flex-start;border-right:1.5px solid #C4A882}
+.pillar-content{padding:32px}
+.pillar-content h3{font-family:var(--serif);font-size:clamp(18px,2.5vw,26px);font-weight:400;color:#8B5E1A;margin-bottom:10px}
+.pillar-content p{font-size:14px;color:#5A4030;line-height:1.8}
+.pillar-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.p-tag{font-size:11px;padding:3px 10px;border-radius:20px;background:#F5EDD6;border:1px solid #D4B080;color:#8B5E1A}
+@media(max-width:500px){.pillar{grid-template-columns:44px 1fr}.pillar-num{font-size:32px;padding:20px 10px}.pillar-content{padding:20px 16px}}
+
+/* OFFERS */
+.offers{background:var(--dark2);border-top:0.5px solid var(--border)}
+.offer-cards{display:flex;flex-direction:column;gap:0;background:#D4C4B0;border:1.5px solid #C4A882;border-radius:8px;overflow:hidden;margin-top:48px}
+.offer-card{background:#FFFFFF;padding:0;overflow:hidden;transition:background .2s;border-bottom:1px solid #D4C4B0}
+.offer-card:hover{background:#FDF8F0}
+.offer-card-inner{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start;padding:32px 36px}
+.offer-badge{display:inline-block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 12px;border-radius:1px;margin-bottom:14px;font-weight:500}
+.badge-free{background:#F0EBE0;color:#7A6050;border:1px solid #D4C4B0}
+.badge-course{background:#E8F5EE;color:#2A7A4A;border:1px solid #A8D4B8}
+.badge-single{background:#E8F0F8;color:#2A5A8A;border:1px solid #A8C0D8}
+.badge-flagship{background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080}
+.offer-card h3{font-family:var(--serif);font-size:clamp(20px,2.8vw,30px);font-weight:400;color:#2C1A0E;line-height:1.15;margin-bottom:10px}
+.offer-card h3 em{font-style:italic;color:#B8832A}
+.offer-card .offer-desc{font-size:14px;color:#5A4030;line-height:1.75;max-width:520px;margin-bottom:20px}
+.offer-includes{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:24px}
+.offer-includes li{font-size:13px;color:#5A4030;display:flex;gap:10px;align-items:flex-start;line-height:1.55}
+.offer-includes li::before{content:'◈';color:#B8832A;font-size:10px;flex-shrink:0;margin-top:3px}
+.offer-price-block{text-align:right;min-width:120px}
+.offer-price{font-family:var(--serif);font-size:clamp(28px,4vw,48px);font-weight:300;color:#B8832A;line-height:1}
+.offer-price-note{font-size:11px;color:#9A7A5A;margin-top:4px;letter-spacing:.05em}
+.offer-btn{display:inline-block;margin-top:16px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:10px 22px;border-radius:1px;cursor:pointer;border:none;text-decoration:none;transition:all .2s}
+.btn-sm-gold{background:#B8832A;color:#FAF6F0}
+.btn-sm-gold:hover{background:#8B5E1A}
+.btn-sm-outline{background:transparent;color:#8B5E1A;border:1px solid #C4A882}
+.btn-sm-outline:hover{border-color:#8B5E1A;color:#2C1A0E;background:#F5EDD6}
+.flagship-card{background:linear-gradient(135deg,#3D2B1A 0%,#2C1A0E 100%)!important;border-top:2px solid #C4A882!important}
+@media(max-width:600px){.offer-card-inner{grid-template-columns:1fr}.offer-price-block{text-align:left}}
+
+/* HOW IT WORKS */
+.funnel-section{background:var(--dark);border-top:0.5px solid var(--border)}
+.steps{display:flex;flex-direction:column;gap:0;margin-top:48px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:0;border-bottom:1px solid #D4C4B0;padding:28px 0;transition:background .2s}
+.step:hover{background:#FDF8F0}
+.step:last-child{border-bottom:none}
+.step-num{font-family:var(--serif);font-size:44px;font-weight:300;color:#C4A882;line-height:1;padding-right:20px}
+.step-content h4{font-family:var(--serif);font-size:clamp(18px,2.5vw,24px);font-weight:400;color:#2C1A0E;margin-bottom:6px}
+.step-content p{font-size:14px;color:#5A4030;line-height:1.75}
+.step-action{display:inline-block;margin-top:10px;font-size:11px;color:#B8832A;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid rgba(184,131,42,0.4);padding-bottom:2px}
+
+/* TESTIMONIALS */
+.testimonials{background:var(--dark2);border-top:0.5px solid var(--border)}
+.testi-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#D4C4B0;border:1.5px solid #C4A882;border-radius:8px;overflow:hidden;margin-top:48px}
+.testi{background:#FFFFFF;padding:36px 32px;position:relative;transition:background .2s}
+.testi:hover{background:#FDF8F0}
+.testi-mark{font-family:var(--serif);font-size:80px;color:#B8832A;opacity:.15;position:absolute;top:8px;left:20px;line-height:1}
+.testi p{font-family:var(--serif);font-size:clamp(14px,2vw,17px);font-weight:300;font-style:italic;color:#3D2B1A;line-height:1.7;margin-bottom:20px;position:relative;z-index:1;padding-top:20px}
+.testi-author{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A}
+.testi-result{display:inline-block;font-size:11px;padding:4px 12px;background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080;border-radius:20px;margin-top:10px;letter-spacing:.05em}
+@media(max-width:560px){.testi-grid{grid-template-columns:1fr}}
+
+/* CTA */
+.cta-final{background:linear-gradient(160deg,#3D2B1A 0%,#2C1A0E 100%);border-top:0.5px solid rgba(184,131,42,0.3);text-align:center;position:relative;overflow:hidden;padding:clamp(80px,10vw,140px) clamp(20px,5vw,80px)}
+.cta-glow{position:absolute;top:-150px;left:50%;transform:translateX(-50%);width:700px;height:500px;background:radial-gradient(ellipse,rgba(201,168,76,0.07) 0%,transparent 70%);pointer-events:none;animation:breathe 4s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.1)}}
+.cta-final h2{font-family:var(--serif);font-size:clamp(44px,8vw,100px);font-weight:300;line-height:.9;margin-bottom:20px;position:relative;z-index:1;color:#F5EDD6}
+.cta-final h2 em{font-style:italic;color:#E8C97A}
+.cta-final p{font-size:15px;color:#C4A882;max-width:500px;margin:0 auto 48px;line-height:1.9;position:relative;z-index:1}
+.cta-actions{display:flex;flex-direction:column;align-items:center;gap:16px;position:relative;z-index:1}
+.cta-main-btn{font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#2C1A0E;background:#E8C97A;padding:20px 48px;border-radius:1px;cursor:pointer;border:none;transition:all .25s;text-decoration:none;display:inline-block;position:relative;overflow:hidden}
+.cta-main-btn:hover{background:#F5D98A;transform:translateY(-2px);box-shadow:0 12px 40px rgba(232,201,122,0.4)}
+.cta-urgency{font-size:12px;color:#E8C97A;letter-spacing:.08em;margin-top:4px}
+.cta-sub-btn{font-size:12px;color:#E8C97A;border:1px solid rgba(232,201,122,0.5);padding:14px 36px;border-radius:1px;cursor:pointer;background:rgba(232,201,122,0.08);transition:all .2s;text-decoration:none;display:inline-block;letter-spacing:.1em;text-transform:uppercase}
+.cta-sub-btn:hover{border-color:#E8C97A;background:rgba(201,168,76,0.15);color:#fff}
+.guarantee{display:inline-flex;align-items:center;gap:10px;border:0.5px solid rgba(232,201,122,0.3);padding:14px 24px;margin-top:24px;font-size:13px;color:#C4A882;letter-spacing:.04em}
+.guarantee::before{content:'◈';color:#E8C97A;font-size:12px}
+
+/* FOOTER */
+footer{background:#2C1A0E;border-top:0.5px solid #5A3E28;padding:40px clamp(20px,5vw,80px);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer-brand{font-family:var(--serif);font-size:20px;color:#F5EDD6}
+.footer-brand span{color:#E8C97A}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap}
+.footer-links a{font-size:11px;color:#C4A882;text-decoration:none;letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
+.footer-links a:hover{color:#E8C97A}
+.footer-copy{font-size:11px;color:#9A7A5A;width:100%;margin-top:8px;letter-spacing:.04em}
+
+/* STICKY BAR */
+.sticky-bar{position:fixed;bottom:0;left:0;right:0;z-index:99;background:rgba(44,26,14,0.97);backdrop-filter:blur(16px);border-top:1px solid rgba(196,168,130,0.4);padding:12px 40px;display:flex;justify-content:space-between;align-items:center;transform:translateY(100%);transition:transform .4s ease}
+.sticky-bar.visible{transform:translateY(0)}
+.sticky-text{font-size:13px;color:#C4A882}
+.sticky-text strong{color:#F5EDD6;font-weight:500}
+.sticky-urgency{font-size:11px;color:#E8C97A;margin-top:2px;letter-spacing:.05em}
+@media(max-width:600px){.sticky-bar{padding:10px 16px;flex-direction:column;gap:8px;text-align:center}}
+
+/* ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+.fade-up:nth-child(2){transition-delay:.1s}
+.fade-up:nth-child(3){transition-delay:.2s}
+</style>
+</head>
+<body>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  🔥 <strong>June 2026 intake:</strong> 3 of 4 spots filled &nbsp;·&nbsp; <strong style="color:#E8C97A">1 spot remaining for Stronger Than Before</strong> &nbsp;·&nbsp; Next opening: September 2026
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">Laura <span>Cupsa</span></div>
+  <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="nav-cta">Book Free Call</a>
+</nav>
+
+<!-- HERO — SPLIT LAYOUT -->
+<section class="hero" style="min-height:100vh;display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;text-align:left;align-items:stretch">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-particles" id="particles"></div>
+
+  <!-- LEFT — PHOTO -->
+  <div style="position:relative;overflow:hidden;min-height:100vh">
+    <img src="https://i.imgur.com/yDnWTI8.jpg" 
+         alt="Laura Cupsa — 2x World Fitness Champion & NLP Master Coach" 
+         style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block">
+    <div style="position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,rgba(253,248,242,0.3) 100%)"></div>
+    <!-- Credential badge on photo -->
+    <div style="position:absolute;bottom:40px;left:32px;background:rgba(44,26,14,0.85);backdrop-filter:blur(8px);padding:14px 20px;border-left:3px solid #C9A84C">
+      <div style="font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#E8C97A;margin-bottom:4px">Laura Cupsa</div>
+      <div style="font-size:13px;color:#F5EDD6;line-height:1.5">2× World Fitness Champion<br>NLP Master Coach · Timeline Therapist</div>
+    </div>
+  </div>
+
+  <!-- RIGHT — TEXT -->
+  <div style="position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;padding:clamp(60px,8vw,100px) clamp(32px,5vw,72px);background:linear-gradient(160deg,#FDF8F2 0%,#F5EDD6 100%)">
+    <div class="hero-tag" style="margin-bottom:32px;align-self:flex-start">
+      <div class="dot"></div>
+      <span>Now accepting new clients · Limited to 4 per month</span>
+    </div>
+    <h1 style="font-family:var(--serif);font-size:clamp(48px,6vw,90px);font-weight:300;line-height:.92;letter-spacing:-.02em;margin-bottom:16px;color:#2C1A0E;text-align:left">Stronger<br><em style="font-style:italic;color:#B8832A">Than Before</em></h1>
+    <div style="width:48px;height:1px;background:#B8832A;margin:20px 0;opacity:.6"></div>
+    <div style="font-family:var(--serif);font-size:clamp(16px,2vw,22px);font-weight:300;font-style:italic;color:#7A5A3A;margin-bottom:20px">Body · Digestion · Mind · Relationships</div>
+    <p style="font-size:15px;color:#7A5A3A;max-width:420px;margin-bottom:40px;line-height:1.85">The complete 1:1 transformation program for women. 30 years of elite sport + 19 years coaching 11,000+ women.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:48px">
+      <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="btn-gold">Book Free Discovery Call →</a>
+      <a href="#offers" class="btn-outline">See Programs</a>
+    </div>
+    <!-- Stats -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:360px">
+      <div style="background:rgba(255,255,255,0.7);padding:14px 16px;border-radius:4px;border:0.5px solid #D4C4B0">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#B8832A;line-height:1">2×</div>
+        <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A;margin-top:4px">World Champion</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.7);padding:14px 16px;border-radius:4px;border:0.5px solid #D4C4B0">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#B8832A;line-height:1">32</div>
+        <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A;margin-top:4px">Int'l Trophies</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.7);padding:14px 16px;border-radius:4px;border:0.5px solid #D4C4B0">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#B8832A;line-height:1">11K+</div>
+        <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A;margin-top:4px">Women Helped</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.7);padding:14px 16px;border-radius:4px;border:0.5px solid #D4C4B0">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#B8832A;line-height:1">30</div>
+        <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A;margin-top:4px">Years in Sport</div>
+      </div>
+    </div>
+    <div style="margin-top:20px;font-size:11px;color:#9A7A5A;letter-spacing:.06em">USA · Dubai · Romania · Lebanon · Egypt · Bahamas · and beyond</div>
+  </div>
+
+  <!-- MOBILE FALLBACK -->
+  <style>
+  @media(max-width:700px){
+    .hero{grid-template-columns:1fr!important;min-height:auto!important}
+    .hero>div:first-of-type{min-height:60vw!important}
+  }
+  </style>
+</section>
+
+<!-- WITH VS WITHOUT -->
+<section class="wvw-section" style="background:#F0E8DC">
+  <div class="container-wide fade-up">
+    <span class="eyebrow">The difference</span>
+    <h2 class="serif">Without this.<br><em>With this.</em></h2>
+    <div class="wvw-grid">
+      <div class="wvw-col without">
+        <div class="wvw-title bad">✗ &nbsp;Without Stronger Than Before</div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>You wake up exhausted no matter how much you sleep</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Bloating comes back no matter how "healthy" you eat</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>You know what to do — but something always stops you</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Your body doesn't respond to any fitness program</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Old fears and family patterns keep showing up</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Relationships repeat — same people, same pain</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Still waiting for the "right moment" to really begin</span></div>
+      </div>
+      <div class="wvw-col with">
+        <div class="wvw-title good">✓ &nbsp;With Stronger Than Before</div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>You wake up with real energy — nervous system regulated</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Digestion reset — no diets, no restrictions, no suffering</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Mental blocks dissolved through NLP & Timeline Therapy</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Body reshaped in 12 weeks — World Champion method</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Traumas, fears, anxiety — released in 1:1 sessions</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Healthy relationships — because YOU are different now</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>The life you wanted — not in 5 years, in 3 months</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section class="pain" style="background:#FAF6F0">
+  <div class="container-wide fade-up">
+    <span class="eyebrow">This is for you if</span>
+    <p class="pain-intro">"You're doing everything right — and still feeling stuck in your body, your mind, and your life."</p>
+    <div class="pain-grid">
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You feel <strong>exhausted no matter how much you sleep</strong> — your body doesn't respond the way it used to</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You've tried diets, gyms, and programs — <strong>but the results never last</strong> more than a few weeks</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>Your <strong>digestion is a mess</strong> — bloating, heaviness, low energy after every meal</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You're <strong>stressed and overwhelmed</strong> — your mind is racing even when your body is still</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You carry <strong>old fears, traumas, or relationship patterns</strong> that keep showing up in your life</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You want to feel <strong>proud of your body and your life again</strong> — not punished by either</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY + TIMELINE -->
+<section class="story" style="background:#F5EDE0">
+  <div class="story-glow"></div>
+  <div class="container fade-up">
+    <span class="eyebrow">Your Coach</span>
+    <h2 class="serif">I didn't just study<br><em>transformation.</em><br>I lived it.</h2>
+    <div class="story-quote">"32 international trophies. 2 World Champion titles. 30 years in sport. 19 years working with people. And then — I started again from zero."</div>
+    <div class="story-body">
+      <p>After two decades competing at the highest level in rhythmic gymnastics and fitness, I had to rebuild my body, my identity, and my relationship with myself. I know what peak performance feels like — and I know what it feels like to feel completely lost in your own skin.</p>
+      <p>That journey led me to master NLP, Timeline Therapy, Transformational Coaching, and Relationship Coaching — tools I used on myself first, and have now used with over 11,000 women in 19 years of practice.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot active"></div>
+        <div class="tl-year">Age 7 · The beginning</div>
+        <div class="tl-title">First trophy. First identity.</div>
+        <div class="tl-desc">At 7 years old I held my first trophy and knew — performance is in me. A 20-year journey to the highest level had begun.</div>
+        <span class="tl-badge">Rhythmic Gymnastics · Performance begins</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot active"></div>
+        <div class="tl-year">20 Years of Elite Sport</div>
+        <div class="tl-title">2× World Champion. 32 International Trophies.</div>
+        <div class="tl-desc">My body was my weapon. I knew every muscle, every limit, every victory. But no one told me my identity was tied to performance — and what would happen when it ended.</div>
+        <span class="tl-badge">2× World Fitness Champion · 32 Trophies</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">The Turning Point</div>
+        <div class="tl-title">The champion stopped. The woman remained.</div>
+        <div class="tl-desc">When my performance career ended, I realised I knew everything about the body — but nothing about who I was without sport. I had to rebuild completely: body, mind, emotions, relationships. That rebuilding became the method.</div>
+        <span class="tl-badge" style="background:#0a1525;color:#5B9FD4;border-color:#152840">The real transformation begins</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot active"></div>
+        <div class="tl-year">19 Years · 11,000+ Women</div>
+        <div class="tl-title">I became the mentor I never had.</div>
+        <div class="tl-desc">NLP Master Coach. Timeline Therapist. Transformational Coach. Relationship Coach. Not diplomas on a wall — tools I tested on myself first, then brought to over 11,000 women across 19 years of practice.</div>
+        <span class="tl-badge">11,000+ women · Every method tested on herself first</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot active"></div>
+        <div class="tl-year">Today</div>
+        <div class="tl-title">Stronger Than Before — for you.</div>
+        <div class="tl-desc">Everything I learned in 30 years of sport and 19 years working with people — now in a 1:1 program that changes lives in 12 weeks. This is my legacy. And your transformation.</div>
+        <span class="tl-badge">Stronger Than Before · Your transformation starts now</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method" style="background:#F5EDE0">
+  <div class="container fade-up">
+    <span class="eyebrow">The Method</span>
+    <h2 class="serif">Three pillars.<br><em>One complete life.</em></h2>
+    <div class="divider"></div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <div class="pillar-content">
+          <h3>Body Reset — Fitness Without Burnout</h3>
+          <p>Training designed around your body, your hormones, and your real life. No extreme protocols, no punishment. Movement that builds your shape, boosts your energy, and fits into your busy schedule — designed by a woman who won 2 World Fitness titles and 32 international trophies.</p>
+          <div class="pillar-tags"><span class="p-tag">Custom training plan</span><span class="p-tag">Body shape optimization</span><span class="p-tag">No burnout approach</span><span class="p-tag">World Champion method</span></div>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <div class="pillar-content">
+          <h3>Digestion & Inner Reset</h3>
+          <p>Most programs ignore what happens inside. We address digestion, inflammation, and nutrition in a way that reshapes your body from the inside out. No restrictive diets, no calorie counting — just understanding how your body actually works and giving it what it needs.</p>
+          <div class="pillar-tags"><span class="p-tag">Bloating eliminated</span><span class="p-tag">Energy restored</span><span class="p-tag">No diet rules</span><span class="p-tag">Gut-mind connection</span></div>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <div class="pillar-content">
+          <h3>Mind & Relationship Transformation</h3>
+          <p>Using NLP Master Coach, Transformational Coaching, Relationship Coaching, and Timeline Therapy, we dissolve fears, traumas, family patterns, anxiety, and self-sabotage. You don't just change your body — you change who you believe you are.</p>
+          <div class="pillar-tags"><span class="p-tag">NLP reprogramming</span><span class="p-tag">Timeline therapy</span><span class="p-tag">Trauma release</span><span class="p-tag">Relationship patterns</span><span class="p-tag">Anxiety & phobias</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section class="offers" id="offers" style="background:#FAF6F0">
+  <div class="container-wide fade-up">
+    <span class="eyebrow">Programs</span>
+    <h2 class="serif">Choose your<br><em>starting point.</em></h2>
+    <p style="font-size:15px;color:#7A5A3A;margin-top:16px;max-width:560px">Every path leads to the same place — a woman who feels strong, light, and completely herself.</p>
+    <div class="offer-cards">
+      <!-- FREE GUIDE -->
+      <div class="offer-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge badge-free">Free Gift</span>
+            <h3>"Her Whole Self" — <em>Free Guide</em></h3>
+            <p class="offer-desc">A 12-page guide covering fitness, bloating, nervous system regulation, feminine energy, and relationships. Your first step — completely free.</p>
+            <ul class="offer-includes">
+              <li>Why you can't gain or lose weight — the real reasons</li>
+              <li>How to reduce bloating in 7 simple daily steps</li>
+              <li>Your nervous system: how to regulate, not just cope</li>
+              <li>Feminine energy, self-worth, and relationships explained</li>
+              <li>Morning & evening rituals that actually work</li>
+            </ul>
+            <a href="https://instagram.com/lauracupsa" target="_blank" class="offer-btn btn-sm-outline">Send Me the Free Guide — @lauracupsa</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price">FREE</div>
+            <div class="offer-price-note">Instant · No card needed</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FITNESS ONLY -->
+      <div class="offer-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge badge-course">Fitness Program</span>
+            <h3>1 Month Fitness + <em>Digestion Reset</em></h3>
+            <p class="offer-desc">A fully personalised fitness and digestion program — built around your body, your schedule, and your goals. No generic plans. No extreme diets. Real results in 30 days.</p>
+            <ul class="offer-includes">
+              <li>Custom training plan designed specifically for your body</li>
+              <li>Exercise demonstration videos sent by Laura personally</li>
+              <li>Technique correction + weekly progress monitoring</li>
+              <li>Digestion & nutrition guidance — no restrictive diets</li>
+              <li>WhatsApp support throughout the entire month</li>
+              <li>Kick-off call on Zoom or Google Meet to set everything up</li>
+            </ul>
+            <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="offer-btn btn-sm-outline">Book My Free Discovery Call →</a>
+            <a href="https://paypal.me/lcupsa/200" target="_blank" class="offer-btn btn-sm-gold" style="margin-left:8px">Pay Now $200 →</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price">$200</div>
+            <div class="offer-price-note">1 month · Online</div>
+            <div style="font-size:11px;color:#9A7A5A;margin-top:6px;text-align:right">≈ 1,000 lei</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- THERAPY ONLY -->
+      <div class="offer-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge badge-single">Therapy Program</span>
+            <h3>2 Sessions NLP + <em>Deep Healing</em></h3>
+            <p class="offer-desc">Two focused 1:1 sessions using NLP, Timeline Therapy, or Relationship Coaching — targeted at one specific area of your life. Fears, anxiety, trauma, relationships, self-worth. One session can change everything.</p>
+            <ul class="offer-includes">
+              <li>2 private 1:1 sessions on Zoom or Google Meet (60–90 min each)</li>
+              <li>NLP · Timeline Therapy · Relationship Coaching · Trauma Release</li>
+              <li>Focused on one specific area — fears, family, relationships, anxiety</li>
+              <li>WhatsApp support between your two sessions</li>
+              <li>Techniques used by Laura on herself first — then on 11,000+ women</li>
+            </ul>
+            <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="offer-btn btn-sm-outline">Book My Free Discovery Call →</a>
+            <a href="https://paypal.me/lcupsa/200" target="_blank" class="offer-btn btn-sm-gold" style="margin-left:8px">Pay Now $200 →</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price">$200</div>
+            <div class="offer-price-note">2 sessions · Online</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMBINED 1:1 -->
+      <div class="offer-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge" style="background:#F5E8F0;color:#7A2A6A;border:1px solid #D4A8C8;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 12px;border-radius:1px;margin-bottom:14px;font-weight:500;display:inline-block">Combined 1:1</span>
+            <h3>1 Month 1:1 — <em>Fitness OR Therapy</em></h3>
+            <p class="offer-desc">Choose the area you need most right now. One month of deep, personalised 1:1 work — either a complete fitness & digestion transformation, or 6 focused NLP & healing sessions. Not both — one powerful focus.</p>
+            <ul class="offer-includes">
+              <li><strong style="color:#2C1A0E;font-weight:500">Option A — Fitness & Digestion:</strong> Full custom training plan, exercise videos, technique correction, digestion reset, weekly monitoring</li>
+              <li><strong style="color:#2C1A0E;font-weight:500">Option B — 6 NLP Sessions:</strong> Six 1:1 sessions on Zoom — NLP, Timeline Therapy, Relationship Coaching, trauma release, fears, anxiety</li>
+              <li>You choose ONE focus — this is what makes results deeper and faster</li>
+              <li>Full WhatsApp support throughout the entire month</li>
+              <li>Zoom / Google Meet for all sessions and check-ins</li>
+              <li>Perfect bridge toward the full Stronger Than Before program</li>
+            </ul>
+            <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="offer-btn btn-sm-outline">Book My Free Discovery Call →</a>
+            <a href="https://paypal.me/lcupsa/500" target="_blank" class="offer-btn btn-sm-gold" style="margin-left:8px">Pay Now $500 →</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price">$500</div>
+            <div class="offer-price-note">1 month · Online</div>
+            <div style="font-size:11px;color:#B8832A;margin-top:8px;text-align:right;font-weight:500">Best value</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FLAGSHIP -->
+      <div class="offer-card flagship-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge" style="background:rgba(232,201,122,0.15);color:#E8C97A;border:1px solid rgba(232,201,122,0.4);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 12px;border-radius:1px;margin-bottom:14px;font-weight:500;display:inline-block">⭑ Flagship · Most Transformative</span>
+            <h3 style="color:#F5EDD6">Stronger Than Before — <em style="color:#E8C97A">Full 3 Months</em></h3>
+            <p class="offer-desc" style="color:#C4A882">The complete transformation of everything — your body, digestion, mind, fears, relationships, identity. Three months with Laura personally. <strong style="color:#E8C97A">Special launch price — was $5,000, now $2,000 for the first 4 clients.</strong></p>
+            <ul class="offer-includes">
+              <li><strong style="color:#F5EDD6;font-weight:400">36 fitness sessions</strong> — custom plan, body reshape, World Champion method, no burnout</li>
+              <li><strong style="color:#F5EDD6;font-weight:400">10 healing sessions</strong> — NLP, timeline therapy, trauma, family patterns, anxiety, phobias, relationships</li>
+              <li style="color:#C4A882">Personalized digestion & nutrition reset throughout 3 months</li>
+              <li style="color:#C4A882">Daily WhatsApp support + accountability check-ins</li>
+              <li style="color:#C4A882">Full transformation tracking — body, energy, mind, emotions</li>
+              <li style="color:#C4A882">Maximum 4 clients at once — deeply personal, never generic</li>
+            </ul>
+            <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="offer-btn btn-sm-gold">Yes — I'm Ready →</a>
+            <a href="https://paypal.me/lcupsa/2000" target="_blank" class="offer-btn btn-sm-gold" style="margin-top:8px;display:inline-block;background:#E8C97A;color:#2C1A0E">Pay Now $2,000 →</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price" style="color:#E8C97A">$2,000</div>
+            <div class="offer-price-note" style="color:#C4A882">Full program · 3 months</div>
+            <div style="font-size:11px;color:#C4A882;margin-top:8px;text-align:right;line-height:1.5">Payment plans available</div>
+            <div style="font-size:11px;color:#E8C97A;margin-top:8px;text-align:right;background:#3D2B1A;padding:4px 8px;border-radius:4px">🔥 Launch price · Only 4 spots</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="funnel-section" style="background:#FAF6F0">
+  <div class="container fade-up">
+    <span class="eyebrow">How It Works</span>
+    <h2 class="serif">Your path from<br><em>here to there.</em></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>Download the free guide</h4>
+          <p>Start with "Her Whole Self" — 12 pages that will help you understand why you feel stuck and what's actually going on in your body and mind. Your first step toward real change.</p>
+          <span class="step-action">Free download → @lauracupsa on Instagram</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>Book your free 30-min call with Laura</h4>
+          <p>A real conversation — not a sales pitch. Laura listens 80% of the call. At the end she tells you honestly which path fits your situation and goals. No commitment, no pressure.</p>
+          <span class="step-action"><a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" style="color:#B8832A;text-decoration:none;border-bottom:1px solid rgba(184,131,42,0.4)">Click here to book your free call →</a></span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>Choose your starting point</h4>
+          <p>Based on your goals and budget, you choose your entry: a focused 1-month program at $200, the combined 1:1 at $500, or going all-in with the full Stronger Than Before program. Every path leads to transformation.</p>
+          <span class="step-action">Fitness/Therapy 1 month $200 · Combined 1:1 $500 · Full program $2,000</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h4>We begin — and your life changes</h4>
+          <p>From your first session, you'll feel the difference. Built on 30 years of elite performance, 19 years of practice, and genuine care for every woman who chooses to do this work.</p>
+          <span class="step-action">Results felt from week one · 11,000+ women transformed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" style="background:#F0E8DC">
+  <div class="container-wide fade-up">
+    <span class="eyebrow">Client Stories</span>
+    <h2 class="serif">Real women.<br><em>Real transformation.</em></h2>
+    <div class="testi-grid">
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>As a person who was diagnosed with severe anxiety and thyroid issues, stuck in survival mode and fight or flight for years, Laura helped me heal on one of the deepest levels I could ever have imagined. I will be forever grateful.</p>
+        <div class="testi-author">Andi, 34 — USA</div>
+        <div class="testi-result">Severe anxiety healed · Thyroid balanced · Survival mode → thriving</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>From the depths of my heart, I want to express my immense gratitude for the transformative journey with Laura. She is truly a woman of a golden soul. Our work around my relationship with my father changed everything — we hugged for the first time in years.</p>
+        <div class="testi-author">Fatma, 36 — Dubai</div>
+        <div class="testi-result">Family trauma healed · Father relationship restored · Free at last</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>I was really patient with someone and I was so proud of myself — I didn't feel bad, I didn't get angry. Even when driving, when someone does something annoying, I'm just smiling now. I never thought this was possible for me.</p>
+        <div class="testi-author">Daniela, 28 — Romania</div>
+        <div class="testi-result">Anger dissolved · Patience found · Life feels completely different</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>Beautiful Laura — I still can't believe that one therapy session helped me see life through different eyes. After 17 years of addiction, I can finally say my mindset has completely changed. This is nothing short of a miracle.</p>
+        <div class="testi-author">Kay, 38 — Bahamas</div>
+        <div class="testi-result">17 years of addiction released · Complete mindset transformation</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>Thank you Laura for your help and professionalism. Not only are you an expert, you are very spiritual and a great listener. I've been feeling so much better since our very first session — my energy came back in a way I hadn't felt in years.</p>
+        <div class="testi-author">Maryam, 38 — Dubai</div>
+        <div class="testi-result">Energy restored · Emotional exhaustion healed · Herself again</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>I can't believe the difference. I don't just feel a change in how I look — I feel better from the inside. Laura gave me back something I had lost completely: confidence in myself, in my body, and in who I am as a woman.</p>
+        <div class="testi-author">Sawsal, 36 — Lebanon</div>
+        <div class="testi-result">Body reshaped · Inner confidence rebuilt · Identity reclaimed</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>From the depths of my heart — working with Laura unblocked emotions I had been carrying for decades. Her gentle presence guided me through what I thought was impossible. I am not the same person I was before.</p>
+        <div class="testi-author">Pirden, 30 — Dubai</div>
+        <div class="testi-result">Emotional blocks released · Deep inner transformation · New life</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>I've trusted Laura not only with my workouts but also with the therapies, and I can say it helped me enormously. She is doing an absolutely amazing job. After years of feeling emotionally drained, I finally feel like myself again.</p>
+        <div class="testi-author">Ahmed, 36 — Egypt</div>
+        <div class="testi-result">Emotional drain healed · Energy back · Body & mind transformed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- NEXT STEPS -->
+<section style="background:#F5EDE0;border-top:0.5px solid #D4C4B0;padding:clamp(60px,7vw,90px) clamp(20px,5vw,80px);text-align:center">
+  <div style="max-width:700px;margin:0 auto">
+    <span class="eyebrow">What happens next</span>
+    <h2 class="serif" style="margin-bottom:40px">Three steps to<br><em>your transformation.</em></h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:#D4C4B0;border:1px solid #D4C4B0;border-radius:8px;overflow:hidden">
+      <div style="background:#FFFFFF;padding:28px 20px;text-align:center">
+        <div style="font-family:Georgia,serif;font-size:40px;font-weight:300;color:#C4A882;line-height:1;margin-bottom:12px">①</div>
+        <div style="font-size:14px;font-weight:500;color:#2C1A0E;margin-bottom:6px">You book the call</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6">Free 30-min call with Laura. Pick a time that suits you.</div>
+      </div>
+      <div style="background:#FFFFFF;padding:28px 20px;text-align:center">
+        <div style="font-family:Georgia,serif;font-size:40px;font-weight:300;color:#C4A882;line-height:1;margin-bottom:12px">②</div>
+        <div style="font-size:14px;font-weight:500;color:#2C1A0E;margin-bottom:6px">Laura replies in 24h</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6">She reviews your situation and confirms which program fits best.</div>
+      </div>
+      <div style="background:#FDF8F0;padding:28px 20px;text-align:center">
+        <div style="font-family:Georgia,serif;font-size:40px;font-weight:300;color:#B8832A;line-height:1;margin-bottom:12px">③</div>
+        <div style="font-size:14px;font-weight:500;color:#2C1A0E;margin-bottom:6px">We begin</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6">Your first session within days. Results felt from week one.</div>
+      </div>
+    </div>
+    <div style="margin-top:28px">
+      <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="btn-gold" style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#FAF6F0;background:#B8832A;padding:16px 40px;border-radius:1px;text-decoration:none;display:inline-block">Book My Free Call Now →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- PAYMENT METHODS -->
+<section style="background:#FAF6F0;border-top:0.5px solid #D4C4B0;padding:clamp(60px,7vw,90px) clamp(20px,5vw,80px)">
+  <div style="max-width:800px;margin:0 auto">
+    <span class="eyebrow">Payment Options</span>
+    <h2 class="serif" style="margin-bottom:12px">Easy to pay.<br><em>From anywhere.</em></h2>
+    <p style="font-size:14px;color:#7A5A3A;margin-bottom:40px;line-height:1.7">Choose the payment method that works best for you. All options are secure. Programs start at $200.</p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#D4C4B0;border:1.5px solid #C4A882;border-radius:8px;overflow:hidden">
+
+      <!-- PayPal -->
+      <div style="background:#FFFFFF;padding:28px 24px">
+        <div style="font-size:22px;margin-bottom:10px">🅿️</div>
+        <div style="font-size:15px;font-weight:500;color:#2C1A0E;margin-bottom:6px">PayPal / Credit Card</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6;margin-bottom:16px">Pay with PayPal or any credit/debit card (Visa, Mastercard, Amex). No PayPal account needed.</div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <a href="https://paypal.me/lcupsa/200" target="_blank" style="display:block;text-align:center;background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080;padding:10px 16px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;letter-spacing:.05em">Pay $200 →</a>
+          <a href="https://paypal.me/lcupsa/500" target="_blank" style="display:block;text-align:center;background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080;padding:10px 16px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;letter-spacing:.05em">Pay $500 →</a>
+          <a href="https://paypal.me/lcupsa/2000" target="_blank" style="display:block;text-align:center;background:#B8832A;color:#FAF6F0;padding:10px 16px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;letter-spacing:.05em">Pay $2,000 →</a>
+        </div>
+      </div>
+
+      <!-- Revolut -->
+      <div style="background:#FFFFFF;padding:28px 24px">
+        <div style="font-size:22px;margin-bottom:10px">💜</div>
+        <div style="font-size:15px;font-weight:500;color:#2C1A0E;margin-bottom:6px">Revolut</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6;margin-bottom:16px">Instant transfer via Revolut. Ideal for UAE, Europe and Romania clients. Zero fees.</div>
+        <a href="https://revolut.me/cupsaya92" target="_blank" style="display:block;text-align:center;background:#191C33;color:#FFFFFF;padding:10px 16px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;letter-spacing:.05em;margin-bottom:8px">Pay via Revolut → @cupsaya92</a>
+        <div style="font-size:11px;color:#9A7A5A;text-align:center">revolut.me/cupsaya92</div>
+      </div>
+
+      <!-- Bank Transfer -->
+      <div style="background:#FDF8F0;padding:28px 24px;grid-column:1/-1">
+        <div style="font-size:22px;margin-bottom:10px">🏦</div>
+        <div style="font-size:15px;font-weight:500;color:#2C1A0E;margin-bottom:6px">Bank Transfer (IBAN)</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6;margin-bottom:16px">For international bank transfers. Preferred for larger amounts. 3-5 working days.</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:12px">
+          <div>
+            <div style="color:#9A7A5A;margin-bottom:3px;text-transform:uppercase;letter-spacing:.08em;font-size:10px">Beneficiary</div>
+            <div style="color:#2C1A0E;font-weight:500">LAURA-MARIANA CUPSA</div>
+          </div>
+          <div>
+            <div style="color:#9A7A5A;margin-bottom:3px;text-transform:uppercase;letter-spacing:.08em;font-size:10px">IBAN</div>
+            <div style="color:#2C1A0E;font-weight:500">RO47 REVO 0000 1176 3038 6289</div>
+          </div>
+          <div>
+            <div style="color:#9A7A5A;margin-bottom:3px;text-transform:uppercase;letter-spacing:.08em;font-size:10px">BIC / SWIFT</div>
+            <div style="color:#2C1A0E;font-weight:500">REVOROBB</div>
+          </div>
+          <div>
+            <div style="color:#9A7A5A;margin-bottom:3px;text-transform:uppercase;letter-spacing:.08em;font-size:10px">Bank</div>
+            <div style="color:#2C1A0E;font-weight:500">Revolut Bank UAB</div>
+          </div>
+        </div>
+        <div style="margin-top:14px;background:#F5EDD6;border-radius:4px;padding:10px 14px;font-size:12px;color:#8B5E1A">
+          💡 After transfer, please send proof of payment via WhatsApp or Instagram to confirm your spot.
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:24px;font-size:13px;color:#9A7A5A">
+      Not sure which program to choose? <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" style="color:#B8832A;text-decoration:none;border-bottom:1px solid rgba(184,131,42,0.4)">Book a free call first →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:#FAF6F0;border-top:0.5px solid #D4C4B0;padding:clamp(70px,9vw,120px) clamp(20px,5vw,80px)">
+  <div style="max-width:800px;margin:0 auto">
+    <span class="eyebrow">Questions</span>
+    <h2 class="serif">Everything you need<br><em>to know.</em></h2>
+    <div style="margin-top:48px" id="faq-container">
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">Is this too expensive for me?</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">The real question is: what is it costing you to stay exactly where you are? Another year of exhaustion, bloating, anxiety, or relationships that hurt — that has a price too. Programs start at $200 for one month. The full 3-month program is currently at a special launch price of $2,000 — regular price is $5,000. Payment plans are available.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">I don't have much time. Can this still work for me?</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">Everything is designed around your schedule. Sessions are on Zoom or Google Meet — no travel, no gym. WhatsApp support fits into your day naturally. The question isn't whether you have time. It's whether you're ready to make yourself a priority.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">I've tried therapy before and it didn't work.</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">NLP and Timeline Therapy are not traditional talk therapy. They work directly on the nervous system and emotional memory — not just conversation. Most clients feel a difference within the first session. This is also why Laura tested every method on herself first, across 19 years of practice with 11,000+ women.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">Does it work online? I'm not in Dubai.</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">100% online. Laura works with clients from the USA, Romania, Lebanon, Egypt, Bahamas, Dubai, and beyond. Zoom or Google Meet for sessions, WhatsApp for daily support. Location is never a barrier.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">What if I don't see results?</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">If after your first session you don't feel a difference — you get a full refund. No questions asked. Laura has worked with 11,000+ women over 19 years. She knows this works. And she only takes clients she genuinely believes she can help — which is why every journey starts with a free discovery call.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">Where do I start if I'm not sure which program is right?</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">Start with the free discovery call. 30 minutes with Laura personally. She listens, understands where you are, and recommends the right path — honestly, without pressure. You can also download the free "Her Whole Self" guide first to understand the method before committing to anything.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-final" id="apply">
+  <div class="cta-glow"></div>
+  <span class="eyebrow" style="display:block;margin-bottom:24px">Ready to begin</span>
+  <h2>This is your<br><em>moment.</em></h2>
+  <p>Book a free 30-minute discovery call with Laura. No pressure, no pitch — just an honest conversation about where you are and where you want to be.</p>
+  <div class="cta-actions">
+    <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="cta-main-btn">Yes — I'm Ready to Be Stronger Than Before →</a>
+    <div class="cta-urgency">🔥 Launch price $2,000 — regular price $5,000 · Only 4 spots total</div>
+    <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="cta-sub-btn">Book My Free 30-Min Call with Laura</a>
+    <div class="guarantee">Free call · Max 4 clients/month · Payment plans available · First session guarantee · @lauracupsa</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Laura <span>Cupsa</span></div>
+  <div class="footer-links">
+    <a href="#offers">Programs</a>
+    <a href="#apply">Book a Call</a>
+    <a href="https://instagram.com/lauracupsa" target="_blank">@lauracupsa</a>
+  </div>
+  <div class="footer-copy">© Laura Cupsa — 2x World Fitness Champion · NLP Master Coach · Timeline Therapist · 30 Years in Sport · 11,000+ Women Transformed · All rights reserved</div>
+</footer>
+
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/971561231834" target="_blank" 
+   style="position:fixed;bottom:80px;right:24px;z-index:999;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform .2s;text-decoration:none"
+   onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar" id="sticky">
+  <div>
+    <div class="sticky-text"><strong>Stronger Than Before</strong> — Launch price $2,000 · Only 4 spots</div>
+    <div class="sticky-urgency">⏳ Next intake: September 2026</div>
+  </div>
+  <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="nav-cta">Book Free Call</a>
+</div>
+
+<script>
+// Particles
+const container = document.getElementById('particles');
+for(let i=0;i<28;i++){
+  const p = document.createElement('div');
+  p.className = 'particle';
+  p.style.cssText = `left:${Math.random()*100}%;top:${40+Math.random()*50}%;--dur:${4+Math.random()*6}s;--delay:${Math.random()*6}s;width:${1+Math.random()*2}px;height:${1+Math.random()*2}px`;
+  container.appendChild(p);
+}
+// Fade up
+const fadeEls = document.querySelectorAll('.fade-up');
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:0.08});
+fadeEls.forEach(el=>observer.observe(el));
+// Sticky
+const sticky = document.getElementById('sticky');
+window.addEventListener('scroll',()=>{
+  sticky.classList.toggle('visible',window.scrollY>700);
+});
+// FAQ toggle
+function toggleFaq(el){
+  const ans = el.querySelector('.faq-ans');
+  const arrow = el.querySelector('.faq-arrow');
+  const isOpen = ans.style.maxHeight && ans.style.maxHeight !== '0px';
+  // Close all
+  document.querySelectorAll('.faq-ans').forEach(a=>a.style.maxHeight='0px');
+  document.querySelectorAll('.faq-arrow').forEach(a=>{a.style.transform='rotate(0deg)'});
+  // Open clicked
+  if(!isOpen){
+    ans.style.maxHeight = ans.scrollHeight + 'px';
+    arrow.style.transform = 'rotate(45deg)';
+  }
+}
+</script>
+</body>
+</html>
+ontent="Laura Cupsa — Stronger Than Before">
+<meta property="og:description" content="2x World Fitness Champion & NLP Master Coach. Transform your body, digestion, mind & relationships. Online 1:1 programs from $200.">
+<meta property="og:url" content="https://lauracupsa.netlify.app">
+<title>Laura Cupsa — Stronger Than Before</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#B8832A;--gold-light:#D4A854;--gold-pale:#F5EDD6;
+  --dark:#FAF6F0;--dark2:#F2EBE0;--dark3:#EAE0D4;--card:#FFFFFF;--card2:#F8F3EC;
+  --cream:#3D2B1A;--cream2:#5A3E28;
+  --text:#2C1A0E;--muted:#7A6050;--muted2:#9A8070;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'DM Sans',-apple-system,sans-serif;
+  --border:#D4C4B0;
+}
+html{scroll-behavior:smooth}
+body{background:var(--dark);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.7;overflow-x:hidden}
+
+/* URGENCY BAR */
+.urgency-bar{background:linear-gradient(90deg,#3D2B1A,#5A3E28,#3D2B1A);border-bottom:0.5px solid rgba(184,131,42,0.4);padding:10px 24px;text-align:center;font-size:12px;color:#F5EDD6;letter-spacing:.08em;position:relative;overflow:hidden}
+.urgency-bar::before{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.06),transparent);animation:sweep 4s ease-in-out infinite}
+@keyframes sweep{0%{left:-100%}100%{left:200%}}
+.urgency-bar strong{color:#FFD98A}
+
+/* NAV */
+nav{position:sticky;top:0;left:0;right:0;z-index:100;padding:16px 40px;display:flex;justify-content:space-between;align-items:center;background:rgba(250,246,240,0.97);backdrop-filter:blur(16px);border-bottom:0.5px solid #D4C4B0}
+.nav-brand{font-family:var(--serif);font-size:22px;font-weight:400;color:#2C1A0E;letter-spacing:.02em}
+.nav-brand span{color:#B8832A}
+.nav-cta{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#FAF6F0;background:#B8832A;padding:10px 24px;border-radius:1px;cursor:pointer;border:none;transition:all .2s;text-decoration:none}
+.nav-cta:hover{background:var(--gold-light);transform:translateY(-1px)}
+@media(max-width:600px){nav{padding:12px 20px}.nav-brand{font-size:17px}.nav-cta{padding:8px 14px;font-size:10px}}
+
+/* HERO — CENTERED */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(80px,12vw,140px) clamp(20px,6vw,80px) clamp(60px,8vw,100px);position:relative;overflow:hidden;background:linear-gradient(160deg,#FDF8F2 0%,#F5EDD6 50%,#EDE0CC 100%)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 100% 80% at 50% -5%,rgba(184,131,42,0.12) 0%,transparent 65%)}
+.hero-particles{position:absolute;inset:0;pointer-events:none}
+.particle{position:absolute;width:1px;height:1px;background:#B8832A;border-radius:50%;opacity:0;animation:float var(--dur) var(--delay) ease-in-out infinite}
+@keyframes float{0%{opacity:0;transform:translateY(0) scale(0)}20%{opacity:.6}80%{opacity:.2}100%{opacity:0;transform:translateY(-120px) scale(1.5)}}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(184,131,42,0.08) 1px,transparent 1px),linear-gradient(90deg,rgba(184,131,42,0.08) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 80% 60% at 50% 50%,black 30%,transparent 100%)}
+.hero-inner{position:relative;z-index:1;max-width:900px;width:100%}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(184,131,42,0.4);padding:8px 18px;border-radius:1px;margin-bottom:40px;background:rgba(184,131,42,0.08)}
+.hero-tag .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.7)}}
+.hero-tag span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#8B5E1A}
+.hero h1{font-family:var(--serif);font-size:clamp(64px,11vw,130px);font-weight:300;line-height:.9;letter-spacing:-.02em;margin-bottom:16px;color:#2C1A0E}
+.hero h1 em{font-style:italic;color:#B8832A;display:block}
+.hero-line{width:60px;height:1px;background:#B8832A;margin:24px auto;opacity:.6}
+.hero-sub{font-family:var(--serif);font-size:clamp(18px,2.5vw,26px);font-weight:300;font-style:italic;color:#7A5A3A;margin-bottom:24px}
+.hero-desc{font-size:clamp(14px,1.8vw,16px);color:#7A5A3A;max-width:580px;margin:0 auto 52px;line-height:1.9}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;margin-bottom:64px}
+.btn-gold{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#FAF6F0;background:#B8832A;padding:16px 40px;border-radius:1px;cursor:pointer;border:none;transition:all .25s;text-decoration:none;display:inline-block;position:relative;overflow:hidden}
+.btn-gold::after{content:'';position:absolute;top:50%;left:50%;width:0;height:0;background:rgba(255,255,255,0.2);border-radius:50%;transform:translate(-50%,-50%);transition:width .4s,height .4s}
+.btn-gold:hover::after{width:200px;height:200px}
+.btn-gold:hover{background:#8B5E1A;transform:translateY(-2px);box-shadow:0 8px 32px rgba(184,131,42,0.3)}
+.btn-outline{font-size:12px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:#7A5A3A;border:1px solid #C4A882;padding:16px 36px;border-radius:1px;cursor:pointer;background:transparent;transition:all .2s;text-decoration:none;display:inline-block}
+.btn-outline:hover{border-color:#8B5E1A;color:#2C1A0E;background:#F5EDD6}
+.hero-stats{display:flex;gap:clamp(28px,5vw,64px);flex-wrap:wrap;justify-content:center}
+.stat-item{text-align:center}
+.stat-item .num{font-family:var(--serif);font-size:clamp(30px,4vw,48px);font-weight:300;color:#B8832A;line-height:1}
+.stat-item .lbl{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#9A7A5A;margin-top:4px}
+.stat-divider{width:0.5px;height:40px;background:var(--border);align-self:center}
+@media(max-width:480px){.stat-divider{display:none}}
+
+/* SCROLL INDICATOR */
+.scroll-hint{margin-top:56px;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.35}
+.scroll-hint span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#9A7A5A}
+.scroll-line{width:0.5px;height:48px;background:linear-gradient(to bottom,var(--gold),transparent);animation:scrollDrop 2s ease-in-out infinite}
+@keyframes scrollDrop{0%{opacity:0;transform:scaleY(0);transform-origin:top}60%{opacity:1}100%{opacity:0;transform:scaleY(1);transform-origin:top}}
+
+/* SECTIONS */
+section{padding:clamp(70px,9vw,120px) clamp(20px,5vw,80px)}
+.container{max-width:800px;margin:0 auto}
+.container-wide{max-width:1100px;margin:0 auto}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#B8832A;margin-bottom:20px;display:block}
+h2.serif{font-family:var(--serif);font-size:clamp(36px,5vw,68px);font-weight:300;line-height:1.05;letter-spacing:-.01em;color:#2C1A0E}
+h2.serif em{font-style:italic;color:#B8832A}
+.divider{width:48px;height:1px;background:#B8832A;margin:32px 0;opacity:.5}
+
+/* WITH VS WITHOUT */
+.wvw-section{background:var(--dark2);border-top:0.5px solid var(--border)}
+.wvw-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:48px;border:1px solid #D4C4B0;border-radius:8px;overflow:hidden}
+.wvw-col{padding:36px 32px}
+.wvw-col.without{background:#FDF0F0;border-right:1px solid #E8C4C4}
+.wvw-col.with{background:#F0FAF0}
+.wvw-title{font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:24px;display:flex;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid #D4C4B0}
+.wvw-title.bad{color:#CC4444}
+.wvw-title.good{color:#44AA77}
+.wvw-item{display:flex;gap:10px;margin-bottom:14px;font-size:14px;line-height:1.65;align-items:flex-start}
+.wvw-item.bad{color:#8B3A3A}
+.wvw-item.good{color:#2A7A4A}
+.wvw-item .mk{flex-shrink:0;font-size:14px;margin-top:2px}
+@media(max-width:560px){.wvw-grid{grid-template-columns:1fr}.wvw-col.without{border-right:none;border-bottom:0.5px solid var(--border)}}
+
+/* PAIN */
+.pain{background:var(--dark);border-top:0.5px solid var(--border)}
+.pain-intro{font-family:var(--serif);font-size:clamp(20px,3vw,32px);font-weight:300;font-style:italic;color:#5A3E28;line-height:1.5;max-width:640px;margin-bottom:48px}
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #D4C4B0;border-radius:8px;overflow:hidden}
+.pain-item{padding:28px 26px;border-right:1px solid #D4C4B0;border-bottom:1px solid #D4C4B0;background:#FFFFFF}
+.pain-item:nth-child(2n){border-right:none}
+.pain-item:nth-last-child(-n+2){border-bottom:none}
+.pain-mark{color:#B8832A;font-size:16px;margin-bottom:10px}
+.pain-item p{font-size:14px;color:#5A4030;line-height:1.75}
+.pain-item strong{color:#2C1A0E;font-weight:500}
+@media(max-width:520px){.pain-grid{grid-template-columns:1fr}.pain-item{border-right:none}.pain-item:nth-last-child(-n+2){border-bottom:0.5px solid var(--border)}.pain-item:last-child{border-bottom:none}}
+
+/* STORY */
+.story{background:var(--dark2);border-top:0.5px solid var(--border);position:relative;overflow:hidden}
+.story-glow{position:absolute;right:-100px;top:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(201,168,76,0.04) 0%,transparent 70%);pointer-events:none}
+.story-quote{font-family:var(--serif);font-size:clamp(20px,3vw,34px);font-weight:300;font-style:italic;color:#3D2B1A;line-height:1.45;border-left:3px solid #B8832A;padding-left:28px;margin:40px 0}
+.story-body p{font-size:15px;color:#5A4030;line-height:1.9;margin-bottom:20px;max-width:660px}
+/* TIMELINE */
+.timeline{margin-top:48px;padding-top:40px;border-top:0.5px solid var(--border);position:relative;padding-left:32px}
+.timeline::before{content:'';position:absolute;left:8px;top:40px;bottom:0;width:1px;background:linear-gradient(to bottom,#B8832A,transparent)}
+.tl-item{position:relative;margin-bottom:36px}
+.tl-item:last-child{margin-bottom:0}
+.tl-dot{position:absolute;left:-32px;top:6px;width:16px;height:16px;border-radius:50%;border:1.5px solid #B8832A;background:#F5EDE0;z-index:1}
+.tl-dot.active{background:#B8832A}
+.tl-year{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#9A7A5A;margin-bottom:6px}
+.tl-title{font-family:var(--serif);font-size:clamp(16px,2.2vw,22px);font-weight:400;color:#8B5E1A;margin-bottom:8px}
+.tl-desc{font-size:14px;color:#AAA090;line-height:1.75;max-width:580px}
+.tl-badge{display:inline-block;font-size:11px;padding:3px 12px;border-radius:20px;margin-top:10px;background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080}
+
+/* METHOD */
+.method{background:var(--dark);border-top:0.5px solid var(--border)}
+.pillars{margin-top:48px;display:flex;flex-direction:column;gap:0;border:1.5px solid #C4A882;border-radius:8px;overflow:hidden}
+.pillar{display:grid;grid-template-columns:72px 1fr;border-bottom:1.5px solid #C4A882;transition:background .2s;background:#FFFFFF}
+.pillar:hover{background:#FDF8F0}
+.pillar:last-child{border-bottom:none}
+.pillar-num{padding:32px 20px;font-family:var(--serif);font-size:56px;font-weight:300;color:#C4A882;line-height:1;display:flex;align-items:flex-start;border-right:1.5px solid #C4A882}
+.pillar-content{padding:32px}
+.pillar-content h3{font-family:var(--serif);font-size:clamp(18px,2.5vw,26px);font-weight:400;color:#8B5E1A;margin-bottom:10px}
+.pillar-content p{font-size:14px;color:#5A4030;line-height:1.8}
+.pillar-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.p-tag{font-size:11px;padding:3px 10px;border-radius:20px;background:#F5EDD6;border:1px solid #D4B080;color:#8B5E1A}
+@media(max-width:500px){.pillar{grid-template-columns:44px 1fr}.pillar-num{font-size:32px;padding:20px 10px}.pillar-content{padding:20px 16px}}
+
+/* OFFERS */
+.offers{background:var(--dark2);border-top:0.5px solid var(--border)}
+.offer-cards{display:flex;flex-direction:column;gap:0;background:#D4C4B0;border:1.5px solid #C4A882;border-radius:8px;overflow:hidden;margin-top:48px}
+.offer-card{background:#FFFFFF;padding:0;overflow:hidden;transition:background .2s;border-bottom:1px solid #D4C4B0}
+.offer-card:hover{background:#FDF8F0}
+.offer-card-inner{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start;padding:32px 36px}
+.offer-badge{display:inline-block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 12px;border-radius:1px;margin-bottom:14px;font-weight:500}
+.badge-free{background:#F0EBE0;color:#7A6050;border:1px solid #D4C4B0}
+.badge-course{background:#E8F5EE;color:#2A7A4A;border:1px solid #A8D4B8}
+.badge-single{background:#E8F0F8;color:#2A5A8A;border:1px solid #A8C0D8}
+.badge-flagship{background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080}
+.offer-card h3{font-family:var(--serif);font-size:clamp(20px,2.8vw,30px);font-weight:400;color:#2C1A0E;line-height:1.15;margin-bottom:10px}
+.offer-card h3 em{font-style:italic;color:#B8832A}
+.offer-card .offer-desc{font-size:14px;color:#5A4030;line-height:1.75;max-width:520px;margin-bottom:20px}
+.offer-includes{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:24px}
+.offer-includes li{font-size:13px;color:#5A4030;display:flex;gap:10px;align-items:flex-start;line-height:1.55}
+.offer-includes li::before{content:'◈';color:#B8832A;font-size:10px;flex-shrink:0;margin-top:3px}
+.offer-price-block{text-align:right;min-width:120px}
+.offer-price{font-family:var(--serif);font-size:clamp(28px,4vw,48px);font-weight:300;color:#B8832A;line-height:1}
+.offer-price-note{font-size:11px;color:#9A7A5A;margin-top:4px;letter-spacing:.05em}
+.offer-btn{display:inline-block;margin-top:16px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:10px 22px;border-radius:1px;cursor:pointer;border:none;text-decoration:none;transition:all .2s}
+.btn-sm-gold{background:#B8832A;color:#FAF6F0}
+.btn-sm-gold:hover{background:#8B5E1A}
+.btn-sm-outline{background:transparent;color:#8B5E1A;border:1px solid #C4A882}
+.btn-sm-outline:hover{border-color:#8B5E1A;color:#2C1A0E;background:#F5EDD6}
+.flagship-card{background:linear-gradient(135deg,#3D2B1A 0%,#2C1A0E 100%)!important;border-top:2px solid #C4A882!important}
+@media(max-width:600px){.offer-card-inner{grid-template-columns:1fr}.offer-price-block{text-align:left}}
+
+/* HOW IT WORKS */
+.funnel-section{background:var(--dark);border-top:0.5px solid var(--border)}
+.steps{display:flex;flex-direction:column;gap:0;margin-top:48px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:0;border-bottom:1px solid #D4C4B0;padding:28px 0;transition:background .2s}
+.step:hover{background:#FDF8F0}
+.step:last-child{border-bottom:none}
+.step-num{font-family:var(--serif);font-size:44px;font-weight:300;color:#C4A882;line-height:1;padding-right:20px}
+.step-content h4{font-family:var(--serif);font-size:clamp(18px,2.5vw,24px);font-weight:400;color:#2C1A0E;margin-bottom:6px}
+.step-content p{font-size:14px;color:#5A4030;line-height:1.75}
+.step-action{display:inline-block;margin-top:10px;font-size:11px;color:#B8832A;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid rgba(184,131,42,0.4);padding-bottom:2px}
+
+/* TESTIMONIALS */
+.testimonials{background:var(--dark2);border-top:0.5px solid var(--border)}
+.testi-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#D4C4B0;border:1.5px solid #C4A882;border-radius:8px;overflow:hidden;margin-top:48px}
+.testi{background:#FFFFFF;padding:36px 32px;position:relative;transition:background .2s}
+.testi:hover{background:#FDF8F0}
+.testi-mark{font-family:var(--serif);font-size:80px;color:#B8832A;opacity:.15;position:absolute;top:8px;left:20px;line-height:1}
+.testi p{font-family:var(--serif);font-size:clamp(14px,2vw,17px);font-weight:300;font-style:italic;color:#3D2B1A;line-height:1.7;margin-bottom:20px;position:relative;z-index:1;padding-top:20px}
+.testi-author{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A}
+.testi-result{display:inline-block;font-size:11px;padding:4px 12px;background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080;border-radius:20px;margin-top:10px;letter-spacing:.05em}
+@media(max-width:560px){.testi-grid{grid-template-columns:1fr}}
+
+/* CTA */
+.cta-final{background:linear-gradient(160deg,#3D2B1A 0%,#2C1A0E 100%);border-top:0.5px solid rgba(184,131,42,0.3);text-align:center;position:relative;overflow:hidden;padding:clamp(80px,10vw,140px) clamp(20px,5vw,80px)}
+.cta-glow{position:absolute;top:-150px;left:50%;transform:translateX(-50%);width:700px;height:500px;background:radial-gradient(ellipse,rgba(201,168,76,0.07) 0%,transparent 70%);pointer-events:none;animation:breathe 4s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.1)}}
+.cta-final h2{font-family:var(--serif);font-size:clamp(44px,8vw,100px);font-weight:300;line-height:.9;margin-bottom:20px;position:relative;z-index:1;color:#F5EDD6}
+.cta-final h2 em{font-style:italic;color:#E8C97A}
+.cta-final p{font-size:15px;color:#C4A882;max-width:500px;margin:0 auto 48px;line-height:1.9;position:relative;z-index:1}
+.cta-actions{display:flex;flex-direction:column;align-items:center;gap:16px;position:relative;z-index:1}
+.cta-main-btn{font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#2C1A0E;background:#E8C97A;padding:20px 48px;border-radius:1px;cursor:pointer;border:none;transition:all .25s;text-decoration:none;display:inline-block;position:relative;overflow:hidden}
+.cta-main-btn:hover{background:#F5D98A;transform:translateY(-2px);box-shadow:0 12px 40px rgba(232,201,122,0.4)}
+.cta-urgency{font-size:12px;color:#E8C97A;letter-spacing:.08em;margin-top:4px}
+.cta-sub-btn{font-size:12px;color:#E8C97A;border:1px solid rgba(232,201,122,0.5);padding:14px 36px;border-radius:1px;cursor:pointer;background:rgba(232,201,122,0.08);transition:all .2s;text-decoration:none;display:inline-block;letter-spacing:.1em;text-transform:uppercase}
+.cta-sub-btn:hover{border-color:#E8C97A;background:rgba(201,168,76,0.15);color:#fff}
+.guarantee{display:inline-flex;align-items:center;gap:10px;border:0.5px solid rgba(232,201,122,0.3);padding:14px 24px;margin-top:24px;font-size:13px;color:#C4A882;letter-spacing:.04em}
+.guarantee::before{content:'◈';color:#E8C97A;font-size:12px}
+
+/* FOOTER */
+footer{background:#2C1A0E;border-top:0.5px solid #5A3E28;padding:40px clamp(20px,5vw,80px);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer-brand{font-family:var(--serif);font-size:20px;color:#F5EDD6}
+.footer-brand span{color:#E8C97A}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap}
+.footer-links a{font-size:11px;color:#C4A882;text-decoration:none;letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
+.footer-links a:hover{color:#E8C97A}
+.footer-copy{font-size:11px;color:#9A7A5A;width:100%;margin-top:8px;letter-spacing:.04em}
+
+/* STICKY BAR */
+.sticky-bar{position:fixed;bottom:0;left:0;right:0;z-index:99;background:rgba(44,26,14,0.97);backdrop-filter:blur(16px);border-top:1px solid rgba(196,168,130,0.4);padding:12px 40px;display:flex;justify-content:space-between;align-items:center;transform:translateY(100%);transition:transform .4s ease}
+.sticky-bar.visible{transform:translateY(0)}
+.sticky-text{font-size:13px;color:#C4A882}
+.sticky-text strong{color:#F5EDD6;font-weight:500}
+.sticky-urgency{font-size:11px;color:#E8C97A;margin-top:2px;letter-spacing:.05em}
+@media(max-width:600px){.sticky-bar{padding:10px 16px;flex-direction:column;gap:8px;text-align:center}}
+
+/* ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+.fade-up:nth-child(2){transition-delay:.1s}
+.fade-up:nth-child(3){transition-delay:.2s}
+</style>
+</head>
+<body>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  🔥 <strong>June 2026 intake:</strong> 3 of 4 spots filled &nbsp;·&nbsp; <strong style="color:#E8C97A">1 spot remaining for Stronger Than Before</strong> &nbsp;·&nbsp; Next opening: September 2026
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">Laura <span>Cupsa</span></div>
+  <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="nav-cta">Book Free Call</a>
+</nav>
+
+<!-- HERO — SPLIT LAYOUT -->
+<section class="hero" style="min-height:100vh;display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;text-align:left;align-items:stretch">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-particles" id="particles"></div>
+
+  <!-- LEFT — PHOTO -->
+  <div style="position:relative;overflow:hidden;min-height:100vh">
+    <img src="https://i.imgur.com/yDnWTI8.jpg" 
+         alt="Laura Cupsa — 2x World Fitness Champion & NLP Master Coach" 
+         style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block">
+    <div style="position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,rgba(253,248,242,0.3) 100%)"></div>
+    <!-- Credential badge on photo -->
+    <div style="position:absolute;bottom:40px;left:32px;background:rgba(44,26,14,0.85);backdrop-filter:blur(8px);padding:14px 20px;border-left:3px solid #C9A84C">
+      <div style="font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#E8C97A;margin-bottom:4px">Laura Cupsa</div>
+      <div style="font-size:13px;color:#F5EDD6;line-height:1.5">2× World Fitness Champion<br>NLP Master Coach · Timeline Therapist</div>
+    </div>
+  </div>
+
+  <!-- RIGHT — TEXT -->
+  <div style="position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;padding:clamp(60px,8vw,100px) clamp(32px,5vw,72px);background:linear-gradient(160deg,#FDF8F2 0%,#F5EDD6 100%)">
+    <div class="hero-tag" style="margin-bottom:32px;align-self:flex-start">
+      <div class="dot"></div>
+      <span>Now accepting new clients · Limited to 4 per month</span>
+    </div>
+    <h1 style="font-family:var(--serif);font-size:clamp(48px,6vw,90px);font-weight:300;line-height:.92;letter-spacing:-.02em;margin-bottom:16px;color:#2C1A0E;text-align:left">Stronger<br><em style="font-style:italic;color:#B8832A">Than Before</em></h1>
+    <div style="width:48px;height:1px;background:#B8832A;margin:20px 0;opacity:.6"></div>
+    <div style="font-family:var(--serif);font-size:clamp(16px,2vw,22px);font-weight:300;font-style:italic;color:#7A5A3A;margin-bottom:20px">Body · Digestion · Mind · Relationships</div>
+    <p style="font-size:15px;color:#7A5A3A;max-width:420px;margin-bottom:40px;line-height:1.85">The complete 1:1 transformation program for women. 30 years of elite sport + 19 years coaching 11,000+ women.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:48px">
+      <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="btn-gold">Book Free Discovery Call →</a>
+      <a href="#offers" class="btn-outline">See Programs</a>
+    </div>
+    <!-- Stats -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:360px">
+      <div style="background:rgba(255,255,255,0.7);padding:14px 16px;border-radius:4px;border:0.5px solid #D4C4B0">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#B8832A;line-height:1">2×</div>
+        <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A;margin-top:4px">World Champion</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.7);padding:14px 16px;border-radius:4px;border:0.5px solid #D4C4B0">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#B8832A;line-height:1">32</div>
+        <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A;margin-top:4px">Int'l Trophies</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.7);padding:14px 16px;border-radius:4px;border:0.5px solid #D4C4B0">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#B8832A;line-height:1">11K+</div>
+        <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A;margin-top:4px">Women Helped</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.7);padding:14px 16px;border-radius:4px;border:0.5px solid #D4C4B0">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#B8832A;line-height:1">30</div>
+        <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9A7A5A;margin-top:4px">Years in Sport</div>
+      </div>
+    </div>
+    <div style="margin-top:20px;font-size:11px;color:#9A7A5A;letter-spacing:.06em">USA · Dubai · Romania · Lebanon · Egypt · Bahamas · and beyond</div>
+  </div>
+
+  <!-- MOBILE FALLBACK -->
+  <style>
+  @media(max-width:700px){
+    .hero{grid-template-columns:1fr!important;min-height:auto!important}
+    .hero>div:first-of-type{min-height:60vw!important}
+  }
+  </style>
+</section>
+
+<!-- WITH VS WITHOUT -->
+<section class="wvw-section" style="background:#F0E8DC">
+  <div class="container-wide fade-up">
+    <span class="eyebrow">The difference</span>
+    <h2 class="serif">Without this.<br><em>With this.</em></h2>
+    <div class="wvw-grid">
+      <div class="wvw-col without">
+        <div class="wvw-title bad">✗ &nbsp;Without Stronger Than Before</div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>You wake up exhausted no matter how much you sleep</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Bloating comes back no matter how "healthy" you eat</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>You know what to do — but something always stops you</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Your body doesn't respond to any fitness program</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Old fears and family patterns keep showing up</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Relationships repeat — same people, same pain</span></div>
+        <div class="wvw-item bad"><span class="mk">✗</span><span>Still waiting for the "right moment" to really begin</span></div>
+      </div>
+      <div class="wvw-col with">
+        <div class="wvw-title good">✓ &nbsp;With Stronger Than Before</div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>You wake up with real energy — nervous system regulated</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Digestion reset — no diets, no restrictions, no suffering</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Mental blocks dissolved through NLP & Timeline Therapy</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Body reshaped in 12 weeks — World Champion method</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Traumas, fears, anxiety — released in 1:1 sessions</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>Healthy relationships — because YOU are different now</span></div>
+        <div class="wvw-item good"><span class="mk">✓</span><span>The life you wanted — not in 5 years, in 3 months</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section class="pain" style="background:#FAF6F0">
+  <div class="container-wide fade-up">
+    <span class="eyebrow">This is for you if</span>
+    <p class="pain-intro">"You're doing everything right — and still feeling stuck in your body, your mind, and your life."</p>
+    <div class="pain-grid">
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You feel <strong>exhausted no matter how much you sleep</strong> — your body doesn't respond the way it used to</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You've tried diets, gyms, and programs — <strong>but the results never last</strong> more than a few weeks</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>Your <strong>digestion is a mess</strong> — bloating, heaviness, low energy after every meal</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You're <strong>stressed and overwhelmed</strong> — your mind is racing even when your body is still</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You carry <strong>old fears, traumas, or relationship patterns</strong> that keep showing up in your life</p></div>
+      <div class="pain-item"><div class="pain-mark">✦</div><p>You want to feel <strong>proud of your body and your life again</strong> — not punished by either</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY + TIMELINE -->
+<section class="story" style="background:#F5EDE0">
+  <div class="story-glow"></div>
+  <div class="container fade-up">
+    <span class="eyebrow">Your Coach</span>
+    <h2 class="serif">I didn't just study<br><em>transformation.</em><br>I lived it.</h2>
+    <div class="story-quote">"32 international trophies. 2 World Champion titles. 30 years in sport. 19 years working with people. And then — I started again from zero."</div>
+    <div class="story-body">
+      <p>After two decades competing at the highest level in rhythmic gymnastics and fitness, I had to rebuild my body, my identity, and my relationship with myself. I know what peak performance feels like — and I know what it feels like to feel completely lost in your own skin.</p>
+      <p>That journey led me to master NLP, Timeline Therapy, Transformational Coaching, and Relationship Coaching — tools I used on myself first, and have now used with over 11,000 women in 19 years of practice.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot active"></div>
+        <div class="tl-year">Age 7 · The beginning</div>
+        <div class="tl-title">First trophy. First identity.</div>
+        <div class="tl-desc">At 7 years old I held my first trophy and knew — performance is in me. A 20-year journey to the highest level had begun.</div>
+        <span class="tl-badge">Rhythmic Gymnastics · Performance begins</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot active"></div>
+        <div class="tl-year">20 Years of Elite Sport</div>
+        <div class="tl-title">2× World Champion. 32 International Trophies.</div>
+        <div class="tl-desc">My body was my weapon. I knew every muscle, every limit, every victory. But no one told me my identity was tied to performance — and what would happen when it ended.</div>
+        <span class="tl-badge">2× World Fitness Champion · 32 Trophies</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">The Turning Point</div>
+        <div class="tl-title">The champion stopped. The woman remained.</div>
+        <div class="tl-desc">When my performance career ended, I realised I knew everything about the body — but nothing about who I was without sport. I had to rebuild completely: body, mind, emotions, relationships. That rebuilding became the method.</div>
+        <span class="tl-badge" style="background:#0a1525;color:#5B9FD4;border-color:#152840">The real transformation begins</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot active"></div>
+        <div class="tl-year">19 Years · 11,000+ Women</div>
+        <div class="tl-title">I became the mentor I never had.</div>
+        <div class="tl-desc">NLP Master Coach. Timeline Therapist. Transformational Coach. Relationship Coach. Not diplomas on a wall — tools I tested on myself first, then brought to over 11,000 women across 19 years of practice.</div>
+        <span class="tl-badge">11,000+ women · Every method tested on herself first</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot active"></div>
+        <div class="tl-year">Today</div>
+        <div class="tl-title">Stronger Than Before — for you.</div>
+        <div class="tl-desc">Everything I learned in 30 years of sport and 19 years working with people — now in a 1:1 program that changes lives in 12 weeks. This is my legacy. And your transformation.</div>
+        <span class="tl-badge">Stronger Than Before · Your transformation starts now</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method" style="background:#F5EDE0">
+  <div class="container fade-up">
+    <span class="eyebrow">The Method</span>
+    <h2 class="serif">Three pillars.<br><em>One complete life.</em></h2>
+    <div class="divider"></div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <div class="pillar-content">
+          <h3>Body Reset — Fitness Without Burnout</h3>
+          <p>Training designed around your body, your hormones, and your real life. No extreme protocols, no punishment. Movement that builds your shape, boosts your energy, and fits into your busy schedule — designed by a woman who won 2 World Fitness titles and 32 international trophies.</p>
+          <div class="pillar-tags"><span class="p-tag">Custom training plan</span><span class="p-tag">Body shape optimization</span><span class="p-tag">No burnout approach</span><span class="p-tag">World Champion method</span></div>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <div class="pillar-content">
+          <h3>Digestion & Inner Reset</h3>
+          <p>Most programs ignore what happens inside. We address digestion, inflammation, and nutrition in a way that reshapes your body from the inside out. No restrictive diets, no calorie counting — just understanding how your body actually works and giving it what it needs.</p>
+          <div class="pillar-tags"><span class="p-tag">Bloating eliminated</span><span class="p-tag">Energy restored</span><span class="p-tag">No diet rules</span><span class="p-tag">Gut-mind connection</span></div>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <div class="pillar-content">
+          <h3>Mind & Relationship Transformation</h3>
+          <p>Using NLP Master Coach, Transformational Coaching, Relationship Coaching, and Timeline Therapy, we dissolve fears, traumas, family patterns, anxiety, and self-sabotage. You don't just change your body — you change who you believe you are.</p>
+          <div class="pillar-tags"><span class="p-tag">NLP reprogramming</span><span class="p-tag">Timeline therapy</span><span class="p-tag">Trauma release</span><span class="p-tag">Relationship patterns</span><span class="p-tag">Anxiety & phobias</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section class="offers" id="offers" style="background:#FAF6F0">
+  <div class="container-wide fade-up">
+    <span class="eyebrow">Programs</span>
+    <h2 class="serif">Choose your<br><em>starting point.</em></h2>
+    <p style="font-size:15px;color:#7A5A3A;margin-top:16px;max-width:560px">Every path leads to the same place — a woman who feels strong, light, and completely herself.</p>
+    <div class="offer-cards">
+      <!-- FREE GUIDE -->
+      <div class="offer-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge badge-free">Free Gift</span>
+            <h3>"Her Whole Self" — <em>Free Guide</em></h3>
+            <p class="offer-desc">A 12-page guide covering fitness, bloating, nervous system regulation, feminine energy, and relationships. Your first step — completely free.</p>
+            <ul class="offer-includes">
+              <li>Why you can't gain or lose weight — the real reasons</li>
+              <li>How to reduce bloating in 7 simple daily steps</li>
+              <li>Your nervous system: how to regulate, not just cope</li>
+              <li>Feminine energy, self-worth, and relationships explained</li>
+              <li>Morning & evening rituals that actually work</li>
+            </ul>
+            <a href="https://instagram.com/lauracupsa" target="_blank" class="offer-btn btn-sm-outline">Send Me the Free Guide — @lauracupsa</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price">FREE</div>
+            <div class="offer-price-note">Instant · No card needed</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FITNESS ONLY -->
+      <div class="offer-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge badge-course">Fitness Program</span>
+            <h3>1 Month Fitness + <em>Digestion Reset</em></h3>
+            <p class="offer-desc">A fully personalised fitness and digestion program — built around your body, your schedule, and your goals. No generic plans. No extreme diets. Real results in 30 days.</p>
+            <ul class="offer-includes">
+              <li>Custom training plan designed specifically for your body</li>
+              <li>Exercise demonstration videos sent by Laura personally</li>
+              <li>Technique correction + weekly progress monitoring</li>
+              <li>Digestion & nutrition guidance — no restrictive diets</li>
+              <li>WhatsApp support throughout the entire month</li>
+              <li>Kick-off call on Zoom or Google Meet to set everything up</li>
+            </ul>
+            <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="offer-btn btn-sm-outline">Book My Free Discovery Call →</a>
+            <a href="https://paypal.me/lcupsa/200" target="_blank" class="offer-btn btn-sm-gold" style="margin-left:8px">Pay Now $200 →</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price">$200</div>
+            <div class="offer-price-note">1 month · Online</div>
+            <div style="font-size:11px;color:#9A7A5A;margin-top:6px;text-align:right">≈ 1,000 lei</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- THERAPY ONLY -->
+      <div class="offer-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge badge-single">Therapy Program</span>
+            <h3>2 Sessions NLP + <em>Deep Healing</em></h3>
+            <p class="offer-desc">Two focused 1:1 sessions using NLP, Timeline Therapy, or Relationship Coaching — targeted at one specific area of your life. Fears, anxiety, trauma, relationships, self-worth. One session can change everything.</p>
+            <ul class="offer-includes">
+              <li>2 private 1:1 sessions on Zoom or Google Meet (60–90 min each)</li>
+              <li>NLP · Timeline Therapy · Relationship Coaching · Trauma Release</li>
+              <li>Focused on one specific area — fears, family, relationships, anxiety</li>
+              <li>WhatsApp support between your two sessions</li>
+              <li>Techniques used by Laura on herself first — then on 11,000+ women</li>
+            </ul>
+            <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="offer-btn btn-sm-outline">Book My Free Discovery Call →</a>
+            <a href="https://paypal.me/lcupsa/200" target="_blank" class="offer-btn btn-sm-gold" style="margin-left:8px">Pay Now $200 →</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price">$200</div>
+            <div class="offer-price-note">2 sessions · Online</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMBINED 1:1 -->
+      <div class="offer-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge" style="background:#F5E8F0;color:#7A2A6A;border:1px solid #D4A8C8;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 12px;border-radius:1px;margin-bottom:14px;font-weight:500;display:inline-block">Combined 1:1</span>
+            <h3>1 Month 1:1 — <em>Fitness OR Therapy</em></h3>
+            <p class="offer-desc">Choose the area you need most right now. One month of deep, personalised 1:1 work — either a complete fitness & digestion transformation, or 6 focused NLP & healing sessions. Not both — one powerful focus.</p>
+            <ul class="offer-includes">
+              <li><strong style="color:#2C1A0E;font-weight:500">Option A — Fitness & Digestion:</strong> Full custom training plan, exercise videos, technique correction, digestion reset, weekly monitoring</li>
+              <li><strong style="color:#2C1A0E;font-weight:500">Option B — 6 NLP Sessions:</strong> Six 1:1 sessions on Zoom — NLP, Timeline Therapy, Relationship Coaching, trauma release, fears, anxiety</li>
+              <li>You choose ONE focus — this is what makes results deeper and faster</li>
+              <li>Full WhatsApp support throughout the entire month</li>
+              <li>Zoom / Google Meet for all sessions and check-ins</li>
+              <li>Perfect bridge toward the full Stronger Than Before program</li>
+            </ul>
+            <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="offer-btn btn-sm-outline">Book My Free Discovery Call →</a>
+            <a href="https://paypal.me/lcupsa/500" target="_blank" class="offer-btn btn-sm-gold" style="margin-left:8px">Pay Now $500 →</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price">$500</div>
+            <div class="offer-price-note">1 month · Online</div>
+            <div style="font-size:11px;color:#B8832A;margin-top:8px;text-align:right;font-weight:500">Best value</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FLAGSHIP -->
+      <div class="offer-card flagship-card">
+        <div class="offer-card-inner">
+          <div>
+            <span class="offer-badge" style="background:rgba(232,201,122,0.15);color:#E8C97A;border:1px solid rgba(232,201,122,0.4);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 12px;border-radius:1px;margin-bottom:14px;font-weight:500;display:inline-block">⭑ Flagship · Most Transformative</span>
+            <h3 style="color:#F5EDD6">Stronger Than Before — <em style="color:#E8C97A">Full 3 Months</em></h3>
+            <p class="offer-desc" style="color:#C4A882">The complete transformation of everything — your body, digestion, mind, fears, relationships, identity. Three months with Laura personally. <strong style="color:#E8C97A">Special launch price — was $5,000, now $2,000 for the first 4 clients.</strong></p>
+            <ul class="offer-includes">
+              <li><strong style="color:#F5EDD6;font-weight:400">36 fitness sessions</strong> — custom plan, body reshape, World Champion method, no burnout</li>
+              <li><strong style="color:#F5EDD6;font-weight:400">10 healing sessions</strong> — NLP, timeline therapy, trauma, family patterns, anxiety, phobias, relationships</li>
+              <li style="color:#C4A882">Personalized digestion & nutrition reset throughout 3 months</li>
+              <li style="color:#C4A882">Daily WhatsApp support + accountability check-ins</li>
+              <li style="color:#C4A882">Full transformation tracking — body, energy, mind, emotions</li>
+              <li style="color:#C4A882">Maximum 4 clients at once — deeply personal, never generic</li>
+            </ul>
+            <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="offer-btn btn-sm-gold">Yes — I'm Ready →</a>
+            <a href="https://paypal.me/lcupsa/2000" target="_blank" class="offer-btn btn-sm-gold" style="margin-top:8px;display:inline-block;background:#E8C97A;color:#2C1A0E">Pay Now $2,000 →</a>
+          </div>
+          <div class="offer-price-block">
+            <div class="offer-price" style="color:#E8C97A">$2,000</div>
+            <div class="offer-price-note" style="color:#C4A882">Full program · 3 months</div>
+            <div style="font-size:11px;color:#C4A882;margin-top:8px;text-align:right;line-height:1.5">Payment plans available</div>
+            <div style="font-size:11px;color:#E8C97A;margin-top:8px;text-align:right;background:#3D2B1A;padding:4px 8px;border-radius:4px">🔥 Launch price · Only 4 spots</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="funnel-section" style="background:#FAF6F0">
+  <div class="container fade-up">
+    <span class="eyebrow">How It Works</span>
+    <h2 class="serif">Your path from<br><em>here to there.</em></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>Download the free guide</h4>
+          <p>Start with "Her Whole Self" — 12 pages that will help you understand why you feel stuck and what's actually going on in your body and mind. Your first step toward real change.</p>
+          <span class="step-action">Free download → @lauracupsa on Instagram</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>Book your free 30-min call with Laura</h4>
+          <p>A real conversation — not a sales pitch. Laura listens 80% of the call. At the end she tells you honestly which path fits your situation and goals. No commitment, no pressure.</p>
+          <span class="step-action"><a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" style="color:#B8832A;text-decoration:none;border-bottom:1px solid rgba(184,131,42,0.4)">Click here to book your free call →</a></span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>Choose your starting point</h4>
+          <p>Based on your goals and budget, you choose your entry: a focused 1-month program at $200, the combined 1:1 at $500, or going all-in with the full Stronger Than Before program. Every path leads to transformation.</p>
+          <span class="step-action">Fitness/Therapy 1 month $200 · Combined 1:1 $500 · Full program $2,000</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h4>We begin — and your life changes</h4>
+          <p>From your first session, you'll feel the difference. Built on 30 years of elite performance, 19 years of practice, and genuine care for every woman who chooses to do this work.</p>
+          <span class="step-action">Results felt from week one · 11,000+ women transformed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" style="background:#F0E8DC">
+  <div class="container-wide fade-up">
+    <span class="eyebrow">Client Stories</span>
+    <h2 class="serif">Real women.<br><em>Real transformation.</em></h2>
+    <div class="testi-grid">
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>As a person who was diagnosed with severe anxiety and thyroid issues, stuck in survival mode and fight or flight for years, Laura helped me heal on one of the deepest levels I could ever have imagined. I will be forever grateful.</p>
+        <div class="testi-author">Andi, 34 — USA</div>
+        <div class="testi-result">Severe anxiety healed · Thyroid balanced · Survival mode → thriving</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>From the depths of my heart, I want to express my immense gratitude for the transformative journey with Laura. She is truly a woman of a golden soul. Our work around my relationship with my father changed everything — we hugged for the first time in years.</p>
+        <div class="testi-author">Fatma, 36 — Dubai</div>
+        <div class="testi-result">Family trauma healed · Father relationship restored · Free at last</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>I was really patient with someone and I was so proud of myself — I didn't feel bad, I didn't get angry. Even when driving, when someone does something annoying, I'm just smiling now. I never thought this was possible for me.</p>
+        <div class="testi-author">Daniela, 28 — Romania</div>
+        <div class="testi-result">Anger dissolved · Patience found · Life feels completely different</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>Beautiful Laura — I still can't believe that one therapy session helped me see life through different eyes. After 17 years of addiction, I can finally say my mindset has completely changed. This is nothing short of a miracle.</p>
+        <div class="testi-author">Kay, 38 — Bahamas</div>
+        <div class="testi-result">17 years of addiction released · Complete mindset transformation</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>Thank you Laura for your help and professionalism. Not only are you an expert, you are very spiritual and a great listener. I've been feeling so much better since our very first session — my energy came back in a way I hadn't felt in years.</p>
+        <div class="testi-author">Maryam, 38 — Dubai</div>
+        <div class="testi-result">Energy restored · Emotional exhaustion healed · Herself again</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>I can't believe the difference. I don't just feel a change in how I look — I feel better from the inside. Laura gave me back something I had lost completely: confidence in myself, in my body, and in who I am as a woman.</p>
+        <div class="testi-author">Sawsal, 36 — Lebanon</div>
+        <div class="testi-result">Body reshaped · Inner confidence rebuilt · Identity reclaimed</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>From the depths of my heart — working with Laura unblocked emotions I had been carrying for decades. Her gentle presence guided me through what I thought was impossible. I am not the same person I was before.</p>
+        <div class="testi-author">Pirden, 30 — Dubai</div>
+        <div class="testi-result">Emotional blocks released · Deep inner transformation · New life</div>
+      </div>
+      <div class="testi">
+        <div class="testi-mark">"</div>
+        <p>I've trusted Laura not only with my workouts but also with the therapies, and I can say it helped me enormously. She is doing an absolutely amazing job. After years of feeling emotionally drained, I finally feel like myself again.</p>
+        <div class="testi-author">Ahmed, 36 — Egypt</div>
+        <div class="testi-result">Emotional drain healed · Energy back · Body & mind transformed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- NEXT STEPS -->
+<section style="background:#F5EDE0;border-top:0.5px solid #D4C4B0;padding:clamp(60px,7vw,90px) clamp(20px,5vw,80px);text-align:center">
+  <div style="max-width:700px;margin:0 auto">
+    <span class="eyebrow">What happens next</span>
+    <h2 class="serif" style="margin-bottom:40px">Three steps to<br><em>your transformation.</em></h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:#D4C4B0;border:1px solid #D4C4B0;border-radius:8px;overflow:hidden">
+      <div style="background:#FFFFFF;padding:28px 20px;text-align:center">
+        <div style="font-family:Georgia,serif;font-size:40px;font-weight:300;color:#C4A882;line-height:1;margin-bottom:12px">①</div>
+        <div style="font-size:14px;font-weight:500;color:#2C1A0E;margin-bottom:6px">You book the call</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6">Free 30-min call with Laura. Pick a time that suits you.</div>
+      </div>
+      <div style="background:#FFFFFF;padding:28px 20px;text-align:center">
+        <div style="font-family:Georgia,serif;font-size:40px;font-weight:300;color:#C4A882;line-height:1;margin-bottom:12px">②</div>
+        <div style="font-size:14px;font-weight:500;color:#2C1A0E;margin-bottom:6px">Laura replies in 24h</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6">She reviews your situation and confirms which program fits best.</div>
+      </div>
+      <div style="background:#FDF8F0;padding:28px 20px;text-align:center">
+        <div style="font-family:Georgia,serif;font-size:40px;font-weight:300;color:#B8832A;line-height:1;margin-bottom:12px">③</div>
+        <div style="font-size:14px;font-weight:500;color:#2C1A0E;margin-bottom:6px">We begin</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6">Your first session within days. Results felt from week one.</div>
+      </div>
+    </div>
+    <div style="margin-top:28px">
+      <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="btn-gold" style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#FAF6F0;background:#B8832A;padding:16px 40px;border-radius:1px;text-decoration:none;display:inline-block">Book My Free Call Now →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- PAYMENT METHODS -->
+<section style="background:#FAF6F0;border-top:0.5px solid #D4C4B0;padding:clamp(60px,7vw,90px) clamp(20px,5vw,80px)">
+  <div style="max-width:800px;margin:0 auto">
+    <span class="eyebrow">Payment Options</span>
+    <h2 class="serif" style="margin-bottom:12px">Easy to pay.<br><em>From anywhere.</em></h2>
+    <p style="font-size:14px;color:#7A5A3A;margin-bottom:40px;line-height:1.7">Choose the payment method that works best for you. All options are secure. Programs start at $200.</p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#D4C4B0;border:1.5px solid #C4A882;border-radius:8px;overflow:hidden">
+
+      <!-- PayPal -->
+      <div style="background:#FFFFFF;padding:28px 24px">
+        <div style="font-size:22px;margin-bottom:10px">🅿️</div>
+        <div style="font-size:15px;font-weight:500;color:#2C1A0E;margin-bottom:6px">PayPal / Credit Card</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6;margin-bottom:16px">Pay with PayPal or any credit/debit card (Visa, Mastercard, Amex). No PayPal account needed.</div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <a href="https://paypal.me/lcupsa/200" target="_blank" style="display:block;text-align:center;background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080;padding:10px 16px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;letter-spacing:.05em">Pay $200 →</a>
+          <a href="https://paypal.me/lcupsa/500" target="_blank" style="display:block;text-align:center;background:#F5EDD6;color:#8B5E1A;border:1px solid #D4B080;padding:10px 16px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;letter-spacing:.05em">Pay $500 →</a>
+          <a href="https://paypal.me/lcupsa/2000" target="_blank" style="display:block;text-align:center;background:#B8832A;color:#FAF6F0;padding:10px 16px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;letter-spacing:.05em">Pay $2,000 →</a>
+        </div>
+      </div>
+
+      <!-- Revolut -->
+      <div style="background:#FFFFFF;padding:28px 24px">
+        <div style="font-size:22px;margin-bottom:10px">💜</div>
+        <div style="font-size:15px;font-weight:500;color:#2C1A0E;margin-bottom:6px">Revolut</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6;margin-bottom:16px">Instant transfer via Revolut. Ideal for UAE, Europe and Romania clients. Zero fees.</div>
+        <a href="https://revolut.me/cupsaya92" target="_blank" style="display:block;text-align:center;background:#191C33;color:#FFFFFF;padding:10px 16px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;letter-spacing:.05em;margin-bottom:8px">Pay via Revolut → @cupsaya92</a>
+        <div style="font-size:11px;color:#9A7A5A;text-align:center">revolut.me/cupsaya92</div>
+      </div>
+
+      <!-- Bank Transfer -->
+      <div style="background:#FDF8F0;padding:28px 24px;grid-column:1/-1">
+        <div style="font-size:22px;margin-bottom:10px">🏦</div>
+        <div style="font-size:15px;font-weight:500;color:#2C1A0E;margin-bottom:6px">Bank Transfer (IBAN)</div>
+        <div style="font-size:13px;color:#7A5A3A;line-height:1.6;margin-bottom:16px">For international bank transfers. Preferred for larger amounts. 3-5 working days.</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:12px">
+          <div>
+            <div style="color:#9A7A5A;margin-bottom:3px;text-transform:uppercase;letter-spacing:.08em;font-size:10px">Beneficiary</div>
+            <div style="color:#2C1A0E;font-weight:500">LAURA-MARIANA CUPSA</div>
+          </div>
+          <div>
+            <div style="color:#9A7A5A;margin-bottom:3px;text-transform:uppercase;letter-spacing:.08em;font-size:10px">IBAN</div>
+            <div style="color:#2C1A0E;font-weight:500">RO47 REVO 0000 1176 3038 6289</div>
+          </div>
+          <div>
+            <div style="color:#9A7A5A;margin-bottom:3px;text-transform:uppercase;letter-spacing:.08em;font-size:10px">BIC / SWIFT</div>
+            <div style="color:#2C1A0E;font-weight:500">REVOROBB</div>
+          </div>
+          <div>
+            <div style="color:#9A7A5A;margin-bottom:3px;text-transform:uppercase;letter-spacing:.08em;font-size:10px">Bank</div>
+            <div style="color:#2C1A0E;font-weight:500">Revolut Bank UAB</div>
+          </div>
+        </div>
+        <div style="margin-top:14px;background:#F5EDD6;border-radius:4px;padding:10px 14px;font-size:12px;color:#8B5E1A">
+          💡 After transfer, please send proof of payment via WhatsApp or Instagram to confirm your spot.
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:24px;font-size:13px;color:#9A7A5A">
+      Not sure which program to choose? <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" style="color:#B8832A;text-decoration:none;border-bottom:1px solid rgba(184,131,42,0.4)">Book a free call first →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:#FAF6F0;border-top:0.5px solid #D4C4B0;padding:clamp(70px,9vw,120px) clamp(20px,5vw,80px)">
+  <div style="max-width:800px;margin:0 auto">
+    <span class="eyebrow">Questions</span>
+    <h2 class="serif">Everything you need<br><em>to know.</em></h2>
+    <div style="margin-top:48px" id="faq-container">
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">Is this too expensive for me?</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">The real question is: what is it costing you to stay exactly where you are? Another year of exhaustion, bloating, anxiety, or relationships that hurt — that has a price too. Programs start at $200 for one month. The full 3-month program is currently at a special launch price of $2,000 — regular price is $5,000. Payment plans are available.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">I don't have much time. Can this still work for me?</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">Everything is designed around your schedule. Sessions are on Zoom or Google Meet — no travel, no gym. WhatsApp support fits into your day naturally. The question isn't whether you have time. It's whether you're ready to make yourself a priority.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">I've tried therapy before and it didn't work.</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">NLP and Timeline Therapy are not traditional talk therapy. They work directly on the nervous system and emotional memory — not just conversation. Most clients feel a difference within the first session. This is also why Laura tested every method on herself first, across 19 years of practice with 11,000+ women.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">Does it work online? I'm not in Dubai.</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">100% online. Laura works with clients from the USA, Romania, Lebanon, Egypt, Bahamas, Dubai, and beyond. Zoom or Google Meet for sessions, WhatsApp for daily support. Location is never a barrier.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">What if I don't see results?</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">If after your first session you don't feel a difference — you get a full refund. No questions asked. Laura has worked with 11,000+ women over 19 years. She knows this works. And she only takes clients she genuinely believes she can help — which is why every journey starts with a free discovery call.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" onclick="toggleFaq(this)" style="border-bottom:1px solid #D4C4B0;padding:20px 0;cursor:pointer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <span style="font-size:15px;font-weight:400;color:#2C1A0E">Where do I start if I'm not sure which program is right?</span>
+          <span style="font-size:20px;color:#B8832A;flex-shrink:0;transition:transform .3s" class="faq-arrow">+</span>
+        </div>
+        <div class="faq-ans" style="max-height:0;overflow:hidden;transition:max-height .4s ease">
+          <p style="font-size:14px;color:#5A4030;line-height:1.8;padding-top:12px">Start with the free discovery call. 30 minutes with Laura personally. She listens, understands where you are, and recommends the right path — honestly, without pressure. You can also download the free "Her Whole Self" guide first to understand the method before committing to anything.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-final" id="apply">
+  <div class="cta-glow"></div>
+  <span class="eyebrow" style="display:block;margin-bottom:24px">Ready to begin</span>
+  <h2>This is your<br><em>moment.</em></h2>
+  <p>Book a free 30-minute discovery call with Laura. No pressure, no pitch — just an honest conversation about where you are and where you want to be.</p>
+  <div class="cta-actions">
+    <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="cta-main-btn">Yes — I'm Ready to Be Stronger Than Before →</a>
+    <div class="cta-urgency">🔥 Launch price $2,000 — regular price $5,000 · Only 4 spots total</div>
+    <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="cta-sub-btn">Book My Free 30-Min Call with Laura</a>
+    <div class="guarantee">Free call · Max 4 clients/month · Payment plans available · First session guarantee · @lauracupsa</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Laura <span>Cupsa</span></div>
+  <div class="footer-links">
+    <a href="#offers">Programs</a>
+    <a href="#apply">Book a Call</a>
+    <a href="https://instagram.com/lauracupsa" target="_blank">@lauracupsa</a>
+  </div>
+  <div class="footer-copy">© Laura Cupsa — 2x World Fitness Champion · NLP Master Coach · Timeline Therapist · 30 Years in Sport · 11,000+ Women Transformed · All rights reserved</div>
+</footer>
+
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/971561231834" target="_blank" 
+   style="position:fixed;bottom:80px;right:24px;z-index:999;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform .2s;text-decoration:none"
+   onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar" id="sticky">
+  <div>
+    <div class="sticky-text"><strong>Stronger Than Before</strong> — Launch price $2,000 · Only 4 spots</div>
+    <div class="sticky-urgency">⏳ Next intake: September 2026</div>
+  </div>
+  <a href="https://calendly.com/lauracupsa4/free-discovery-call-with-laura" target="_blank" class="nav-cta">Book Free Call</a>
+</div>
+
+<script>
+// Particles
+const container = document.getElementById('particles');
+for(let i=0;i<28;i++){
+  const p = document.createElement('div');
+  p.className = 'particle';
+  p.style.cssText = `left:${Math.random()*100}%;top:${40+Math.random()*50}%;--dur:${4+Math.random()*6}s;--delay:${Math.random()*6}s;width:${1+Math.random()*2}px;height:${1+Math.random()*2}px`;
+  container.appendChild(p);
+}
+// Fade up
+const fadeEls = document.querySelectorAll('.fade-up');
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:0.08});
+fadeEls.forEach(el=>observer.observe(el));
+// Sticky
+const sticky = document.getElementById('sticky');
+window.addEventListener('scroll',()=>{
+  sticky.classList.toggle('visible',window.scrollY>700);
+});
+// FAQ toggle
+function toggleFaq(el){
+  const ans = el.querySelector('.faq-ans');
+  const arrow = el.querySelector('.faq-arrow');
+  const isOpen = ans.style.maxHeight && ans.style.maxHeight !== '0px';
+  // Close all
+  document.querySelectorAll('.faq-ans').forEach(a=>a.style.maxHeight='0px');
+  document.querySelectorAll('.faq-arrow').forEach(a=>{a.style.transform='rotate(0deg)'});
+  // Open clicked
+  if(!isOpen){
+    ans.style.maxHeight = ans.scrollHeight + 'px';
+    arrow.style.transform = 'rotate(45deg)';
+  }
+}
+</script>
+</body>
+</html>
